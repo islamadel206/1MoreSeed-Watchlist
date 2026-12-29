@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e12">
+<meta name="description" content="قائمة شخصية منظمة للأفلام والمسلسلات والأنمي مع روابط 1MoreSeed والبحث والتصفية حسب النوع والسنة.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="قائمة أعمالي | 1MoreSeed">
+<meta property="og:description" content="مكتبتك الشخصية للأفلام والمسلسلات والأنمي — بحث، تصفية، وروابط مباشرة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23171e26'/%3E%3Cpath d='M15 15h34v34H15z' fill='none' stroke='%23d7b779' stroke-width='2'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-size='19' font-weight='700' fill='%23f0d9a9'%3E1M%3C/text%3E%3C/svg%3E">
+<title>قائمة أعمالي | 1MoreSeed</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b0e12;
+  --surface: #12171e;
+  --surface-2: #171e26;
+  --surface-3: #1c2630;
+  --line: rgba(221, 231, 238, .095);
+  --line-strong: rgba(221, 231, 238, .16);
+  --text: #f2f2ee;
+  --muted: #9da9b3;
+  --subtle: #74818c;
+  --gold: #d7b779;
+  --gold-light: #f0d9a9;
+  --gold-wash: rgba(215, 183, 121, .12);
+  --wine: #3a202d;
+  --green: #a5d2b5;
+  --green-bg: rgba(92, 157, 113, .12);
+  --amber: #edc47e;
+  --amber-bg: rgba(196, 145, 62, .13);
+  --red: #e49aa0;
+  --red-bg: rgba(182, 78, 91, .13);
+  --radius-xl: 26px;
+  --radius-lg: 19px;
+  --radius-md: 14px;
+  --shadow: 0 24px 70px rgba(0, 0, 0, .28);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(850px 470px at 91% -9%, rgba(108, 57, 70, .28), transparent 64%),
+    radial-gradient(780px 420px at -12% 30%, rgba(55, 82, 83, .16), transparent 66%),
+    var(--bg);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+[hidden] { display: none !important; }
+
+.app-shell {
+  width: min(100% - 44px, 1510px);
+  margin: 0 auto;
+  padding: 24px 0 46px;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  min-width: 0;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(215, 183, 121, .38);
+  border-radius: 14px;
+  color: var(--gold-light);
+  background: linear-gradient(145deg, rgba(215, 183, 121, .17), rgba(58, 32, 45, .52));
+  box-shadow: inset 0 1px rgba(255,255,255,.08), 0 8px 24px rgba(0,0,0,.16);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: -.7px;
+}
+.brand-copy { display: grid; gap: 1px; }
+.brand-copy strong { font-size: 14px; letter-spacing: .2px; }
+.brand-copy small { color: var(--muted); font-size: 10px; letter-spacing: 1.55px; direction: ltr; text-align: right; }
+.topbar-right { display: flex; align-items: center; gap: 10px; }
+.local-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: var(--muted);
+  background: rgba(18, 23, 30, .68);
+  font-size: 11px;
+}
+.local-pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 4px rgba(165, 210, 181, .09);
+}
+.site-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid rgba(215, 183, 121, .35);
+  border-radius: 12px;
+  color: var(--gold-light);
+  background: var(--gold-wash);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 750;
+  transition: .18s ease;
+}
+.site-link:hover { border-color: var(--gold); background: rgba(215,183,121,.19); transform: translateY(-1px); }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+  align-items: center;
+  gap: 24px;
+  min-height: 250px;
+  overflow: hidden;
+  padding: clamp(26px, 4vw, 46px);
+  border: 1px solid rgba(206, 167, 119, .22);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(112deg, rgba(24, 29, 35, .98) 0%, rgba(31, 27, 35, .96) 55%, rgba(48, 30, 42, .92) 100%);
+  box-shadow: var(--shadow);
+}
+.hero::before, .hero::after { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+.hero::before {
+  width: 470px; height: 470px; inset-inline-start: -210px; top: -270px;
+  border: 1px solid rgba(215, 183, 121, .17); border-radius: 50%;
+  box-shadow: 0 0 0 34px rgba(215,183,121,.025), 0 0 0 72px rgba(215,183,121,.018);
+}
+.hero::after {
+  width: 340px; height: 340px; inset-inline-end: 20%; bottom: -290px;
+  border-radius: 50%; background: rgba(135, 73, 88, .13); filter: blur(12px);
+}
+.hero-copy { max-width: 760px; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 9px;
+  color: var(--gold); font-size: 10px; font-weight: 850; letter-spacing: 2.1px;
+  direction: ltr;
+}
+.kicker::before { content: ""; width: 23px; height: 1px; background: var(--gold); opacity: .8; }
+.hero h1 {
+  margin: 12px 0 9px;
+  max-width: 760px;
+  font-size: clamp(28px, 4.1vw, 48px);
+  line-height: 1.25;
+  letter-spacing: -.8px;
+  font-weight: 850;
+}
+.hero h1 span { color: var(--gold-light); }
+.hero p { max-width: 660px; margin: 0; color: #b8c0c5; font-size: 14px; line-height: 1.9; }
+.hero-bottom { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px; margin-top: 22px; }
+.hero-caption { color: #8f9aa3; font-size: 11px; }
+.hero-caption strong { color: #d9d5cd; font-weight: 650; }
+.hero-divider { width: 1px; height: 16px; background: rgba(255,255,255,.15); }
+.hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+  direction: ltr;
+}
+.poster-stack { position: relative; width: 250px; height: 174px; }
+.poster {
+  position: absolute;
+  width: 110px; height: 150px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 13px;
+  background: linear-gradient(155deg, #53636a, #1d2a32 56%, #11171d);
+  box-shadow: 0 16px 32px rgba(0,0,0,.3);
+}
+.poster::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.72), transparent 68%); }
+.poster::after { content: ""; position: absolute; width: 110px; height: 110px; top: -38px; right: -28px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; box-shadow: 0 0 0 15px rgba(255,255,255,.035), 0 0 0 32px rgba(255,255,255,.025); }
+.poster-one { right: 5px; top: 14px; transform: rotate(10deg); background: linear-gradient(150deg, #805c51, #3c2932 58%, #15171d); }
+.poster-two { right: 72px; top: 3px; transform: rotate(-5deg); background: linear-gradient(150deg, #657b73, #31423e 58%, #151a20); }
+.poster-three { right: 139px; top: 17px; transform: rotate(-15deg); background: linear-gradient(150deg, #9c805a, #51402f 58%, #18191d); }
+.poster-label { position: absolute; z-index: 1; right: 10px; bottom: 12px; color: #f5ead7; font-size: 8px; font-weight: 800; letter-spacing: 1.1px; }
+.poster-mark { position: absolute; z-index: 1; top: 13px; left: 11px; color: rgba(255,255,255,.72); font-size: 20px; font-weight: 900; }
+.poster-orbit { position: absolute; width: 188px; height: 188px; border: 1px solid rgba(215,183,121,.2); border-radius: 50%; }
+.poster-orbit::before { content: ""; position: absolute; width: 7px; height: 7px; left: 20px; top: 37px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 16px var(--gold); }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 18px;
+}
+.stat {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 15px 17px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(22, 28, 35, .96), rgba(17, 22, 29, .94));
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.stat-icon {
+  display: grid;
+  place-items: center;
+  width: 42px; height: 42px; flex: 0 0 auto;
+  border: 1px solid rgba(215,183,121,.19);
+  border-radius: 13px;
+  color: var(--gold-light);
+  background: var(--gold-wash);
+}
+.stat:nth-child(2) .stat-icon { color: #d8b0a1; background: rgba(171,106,90,.12); border-color: rgba(171,106,90,.2); }
+.stat:nth-child(3) .stat-icon { color: #a8c5c0; background: rgba(103,151,143,.12); border-color: rgba(103,151,143,.2); }
+.stat:nth-child(4) .stat-icon { color: #b9b0d8; background: rgba(139,121,178,.12); border-color: rgba(139,121,178,.2); }
+.stat-copy { display: grid; min-width: 0; gap: 1px; }
+.stat b { display: block; color: var(--text); font-size: 25px; line-height: 1.2; font-weight: 800; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 11px; }
+
+.add-panel {
+  margin: 0 0 20px;
+  padding: 22px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(145deg, rgba(21, 27, 34, .98), rgba(17, 22, 28, .98));
+  box-shadow: 0 16px 42px rgba(0,0,0,.16);
+}
+.add-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 17px; }
+.add-title-wrap { display: flex; align-items: center; gap: 12px; }
+.add-heading-icon {
+  display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 auto;
+  color: #1a1712; background: linear-gradient(140deg, #ebd29d, #c59c5a);
+  border-radius: 13px; font-size: 23px; font-weight: 500;
+  box-shadow: 0 8px 22px rgba(197,156,90,.16);
+}
+.add-head h2 { margin: 0; color: var(--text); font-size: 16px; font-weight: 800; }
+.add-head small { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+.add-hint { color: var(--muted); font-size: 11px; line-height: 1.75; }
+.add-form {
+  display: grid;
+  grid-template-columns: minmax(210px, 2fr) minmax(125px, .85fr) minmax(120px, .75fr) max-content minmax(190px, 1.45fr) max-content;
+  align-items: stretch;
+  gap: 9px;
+}
+.add-input, .add-select {
+  width: 100%; min-width: 0; min-height: 45px;
+  padding: 10px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  color: var(--text);
+  background: #0e1319;
+  font-size: 12px;
+  outline: none;
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.add-input::placeholder { color: #74808a; }
+.add-input:focus, .add-select:focus, .search:focus { border-color: rgba(215,183,121,.7); box-shadow: 0 0 0 3px rgba(215,183,121,.10); background: #111821; }
+.add-submit, .add-lookup {
+  min-height: 45px; padding: 0 15px;
+  border: 1px solid transparent; border-radius: 12px;
+  cursor: pointer; font-size: 11px; font-weight: 800; white-space: nowrap;
+  transition: transform .18s ease, filter .18s ease, border-color .18s ease;
+}
+.add-submit { color: #1c1710; background: linear-gradient(135deg, #ebd29d, #c69d5e); box-shadow: 0 8px 18px rgba(198,157,94,.14); }
+.add-lookup { color: #d9e5e3; border-color: rgba(117,157,151,.28); background: rgba(83,126,119,.13); }
+.add-submit:hover, .add-lookup:hover { transform: translateY(-1px); filter: brightness(1.06); }
+.add-submit:disabled, .add-lookup:disabled { opacity: .55; cursor: wait; transform: none; }
+.add-feedback {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .9fr);
+  gap: 8px; margin-top: 12px;
+}
+.add-feedback > div { min-width: 0; padding: 9px 12px; border: 1px solid rgba(255,255,255,.055); border-radius: 11px; background: rgba(7,11,15,.42); overflow-wrap: anywhere; }
+#addPreview { color: #c6b48b; text-align: left; direction: ltr; font-family: Consolas, "Courier New", monospace; font-size: 10px; }
+#matchList { display: grid; gap: 7px; margin-top: 10px; }
+.match-choice {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 11px 13px; text-align: right;
+  border: 1px solid var(--line); border-radius: 12px;
+  color: var(--text); background: var(--surface-2); cursor: pointer;
+  transition: border-color .18s ease, background .18s ease;
+}
+.match-choice:hover { border-color: rgba(215,183,121,.55); background: var(--surface-3); }
+.match-choice b { font-size: 12px; }
+.match-choice small { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; }
+.match-choice em { color: var(--gold-light); font-size: 10px; font-style: normal; white-space: nowrap; }
+.add-footnote { margin-top: 11px; color: var(--subtle); font-size: 10px; line-height: 1.7; }
+.add-footnote code { color: #d8c49d; }
+
+.library-layout {
+  display: grid;
+  grid-template-columns: minmax(245px, 285px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+.filter-panel, .results-panel {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: rgba(18, 23, 30, .9);
+  box-shadow: 0 14px 36px rgba(0,0,0,.13);
+}
+.filter-panel { position: sticky; top: 16px; padding: 18px; }
+.panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 15px; }
+.panel-heading h2, .results-title h2 { margin: 0; color: var(--text); font-size: 15px; font-weight: 800; }
+.panel-heading small { color: var(--muted); font-size: 10px; }
+.search-wrap { position: relative; margin-bottom: 18px; }
+.search-icon { position: absolute; top: 50%; inset-inline-start: 13px; transform: translateY(-50%); color: #8d9aa4; pointer-events: none; }
+.search {
+  display: block; width: 100%; min-height: 45px;
+  padding: 10px 40px 10px 12px;
+  border: 1px solid var(--line-strong); border-radius: 12px;
+  color: var(--text); background: #0e1319; font-size: 12px; outline: none;
+}
+.search::placeholder { color: #74808a; }
+.control-group + .control-group { margin-top: 19px; padding-top: 17px; border-top: 1px solid var(--line); }
+.control-label { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.control-label strong { color: #dfe2df; font-size: 11px; font-weight: 800; }
+.control-label span { color: var(--subtle); font-size: 9px; }
+.filters { display: flex; flex-wrap: wrap; gap: 7px; }
+.filter, .action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 34px; padding: 6px 10px;
+  border: 1px solid var(--line-strong); border-radius: 10px;
+  color: #aeb8bf; background: #151c24;
+  cursor: pointer; font-size: 10px; font-weight: 750;
+  transition: .16s ease;
+}
+.filter:hover, .action:hover { border-color: rgba(215,183,121,.5); color: var(--text); background: #202833; }
+.filter.active { border-color: rgba(215,183,121,.52); color: #f0d8a8; background: rgba(215,183,121,.13); box-shadow: inset 0 0 0 1px rgba(215,183,121,.06); }
+.action.restore { border-color: rgba(165,210,181,.25); color: var(--green); background: var(--green-bg); }
+.yearbar {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  max-height: 310px; overflow: auto;
+  padding: 2px 2px 5px;
+  scrollbar-width: thin; scrollbar-color: #46515a transparent;
+}
+.yearbtn {
+  display: inline-flex; align-items: center; gap: 5px;
+  min-height: 31px; padding: 5px 9px;
+  border: 1px solid var(--line); border-radius: 9px;
+  color: #b8c0c5; background: #111820;
+  cursor: pointer; font-size: 10px; font-weight: 700; font-variant-numeric: tabular-nums;
+  transition: .16s ease;
+}
+.yearbtn:hover { border-color: rgba(215,183,121,.42); color: var(--gold-light); }
+.yearbtn.active { border-color: rgba(215,183,121,.58); color: #19150f; background: linear-gradient(135deg, #e8d09b, #c69d5e); }
+.yearbtn span { opacity: .62; font-size: 9px; }
+.yearbtn.active span { opacity: .78; }
+
+.results-panel { padding: 19px; }
+.results-heading {
+  display: flex; align-items: end; justify-content: space-between; gap: 12px;
+  margin-bottom: 15px; padding: 0 2px 13px; border-bottom: 1px solid var(--line);
+}
+.results-title { display: grid; gap: 2px; }
+.results-eyebrow { color: var(--gold); font-size: 9px; font-weight: 850; letter-spacing: 1.8px; direction: ltr; }
+.results-title h2 { font-size: 17px; }
+.results-subtitle { color: var(--muted); font-size: 10px; }
+.results-context { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 10px; white-space: nowrap; }
+.results-context::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); opacity: .8; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+.item {
+  position: relative; display: flex; align-items: stretch; gap: 10px;
+  min-width: 0; min-height: 150px; padding: 17px 16px 15px;
+  border: 1px solid var(--line); border-radius: 16px;
+  background: linear-gradient(145deg, rgba(26,33,41,.98), rgba(19,25,32,.98));
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.item:hover { transform: translateY(-2px); border-color: rgba(215,183,121,.32); box-shadow: 0 12px 26px rgba(0,0,0,.16); }
+.main { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.name { display: block; max-width: 100%; padding-inline-end: 4px; color: #f0f0eb; font-size: 14px; font-weight: 800; line-height: 1.5; overflow-wrap: anywhere; }
+.meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 9px; }
+.tag { display: inline-flex; align-items: center; min-height: 22px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 7px; color: #bac3c8; background: rgba(9,14,19,.38); }
+.status { display: inline-flex; align-items: center; gap: 5px; color: var(--green); }
+.status::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.status.warning { color: var(--amber); }
+.note { margin-top: 7px; color: #8e9aa3; font-size: 10px; line-height: 1.65; overflow-wrap: anywhere; }
+.links { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 13px; }
+.open, .editlink, .delete {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 31px; padding: 6px 10px;
+  border: 1px solid transparent; border-radius: 9px;
+  cursor: pointer; text-decoration: none;
+  font-size: 10px; font-weight: 800; white-space: nowrap;
+  transition: .16s ease;
+}
+.open { color: #201a10; background: linear-gradient(135deg, #ebd29d, #c59b5b); }
+.open:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.editlink { color: #c2d8d3; border-color: rgba(116,158,151,.25); background: rgba(77,125,116,.12); }
+.editlink:hover { border-color: rgba(116,158,151,.5); background: rgba(77,125,116,.2); }
+.actions { display: flex; flex: 0 0 auto; align-items: flex-start; }
+.delete { min-height: 29px; padding: 5px 8px; color: #d89da2; border-color: rgba(185,91,103,.22); background: rgba(150,64,75,.10); font-size: 9px; }
+.delete:hover { color: #ffd9dc; border-color: rgba(204,105,117,.48); background: rgba(150,64,75,.21); }
+.empty { display: none; padding: 54px 18px; border: 1px dashed var(--line-strong); border-radius: 15px; color: var(--muted); text-align: center; font-size: 13px; }
+.foot { margin-top: 22px; padding: 16px 4px 0; border-top: 1px solid var(--line); color: var(--subtle); font-size: 10px; text-align: center; }
+.toast {
+  position: fixed; z-index: 20; inset-inline-start: 22px; bottom: 22px;
+  display: none; max-width: min(440px, calc(100vw - 32px));
+  padding: 12px 16px; border: 1px solid var(--line-strong); border-radius: 13px;
+  color: var(--text); background: #202832; box-shadow: 0 18px 50px rgba(0,0,0,.38);
+  font-size: 12px;
+}
+.toast button { margin-inline-start: 10px; border: 0; color: var(--gold-light); background: none; font-size: 11px; font-weight: 800; cursor: pointer; }
+
+@media (max-width: 1180px) {
+  .app-shell { width: min(100% - 32px, 1100px); }
+  .add-form { grid-template-columns: minmax(190px, 1.7fr) minmax(120px, .8fr) minmax(115px, .75fr) max-content; }
+  .add-form #addSlug { grid-column: 1 / 3; }
+  .add-submit { grid-column: 3 / 5; }
+}
+@media (max-width: 980px) {
+  .library-layout { grid-template-columns: 1fr; }
+  .filter-panel { position: static; }
+  .yearbar { max-height: 175px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .app-shell { width: min(100% - 24px, 680px); padding-top: 13px; }
+  .topbar { margin-bottom: 12px; }
+  .local-pill { display: none; }
+  .brand-mark { width: 38px; height: 38px; border-radius: 12px; }
+  .hero { grid-template-columns: 1fr; min-height: auto; padding: 24px 22px 20px; }
+  .hero-art { min-height: 115px; margin-top: -4px; }
+  .poster-stack { transform: scale(.77); transform-origin: center top; height: 120px; }
+  .poster-orbit { width: 150px; height: 150px; }
+  .hero h1 { font-size: clamp(27px, 7vw, 38px); }
+  .hero p { font-size: 12px; }
+  .hero-bottom { margin-top: 15px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 11px 0 13px; }
+  .stat { gap: 9px; padding: 11px; border-radius: 15px; }
+  .stat-icon { width: 36px; height: 36px; border-radius: 11px; }
+  .stat b { font-size: 21px; }
+  .stat span { font-size: 10px; }
+  .add-panel { padding: 16px; border-radius: 19px; }
+  .add-head { align-items: flex-start; }
+  .add-head small { max-width: 270px; line-height: 1.6; }
+  .add-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .add-form #addTitle, .add-form #addSlug, .add-form #lookupBtn, .add-form #addSubmit { grid-column: 1 / -1; }
+  .add-feedback { grid-template-columns: 1fr; }
+  .library-layout { gap: 12px; }
+  .filter-panel, .results-panel { padding: 15px; border-radius: 19px; }
+  .grid { grid-template-columns: 1fr; }
+  .item { min-height: 136px; }
+}
+@media (max-width: 420px) {
+  .app-shell { width: calc(100% - 18px); }
+  .topbar-right .site-link { min-height: 34px; padding-inline: 10px; font-size: 10px; }
+  .brand-copy strong { font-size: 12px; }
+  .brand-copy small { font-size: 8px; letter-spacing: 1px; }
+  .hero { padding: 20px 17px 14px; }
+  .hero h1 { font-size: 27px; }
+  .stat { padding: 10px 9px; }
+  .stat-icon { width: 32px; height: 32px; }
+  .stat b { font-size: 19px; }
+  .add-form { grid-template-columns: 1fr; }
+  .add-form > * { grid-column: 1 / -1 !important; }
+  .results-heading { align-items: flex-start; }
+  .results-context { display: none; }
+  .item { padding: 14px 12px; }
+  .name { font-size: 13px; }
+  .delete { padding-inline: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<main class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="https://1moreseed.org/" target="_blank" rel="noopener noreferrer" aria-label="1MoreSeed">
+      <span class="brand-mark">1M</span>
+      <span class="brand-copy"><strong>مكتبتي للمشاهدة</strong><small>PERSONAL WATCHLIST</small></span>
+    </a>
+    <div class="topbar-right">
+      <span class="local-pill">قائمة شخصية</span>
+      <a class="site-link" href="https://1moreseed.org/" target="_blank" rel="noopener noreferrer">زيارة 1MoreSeed <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="pageTitle">
+    <div class="hero-copy">
+      <div class="kicker">YOUR PERSONAL MEDIA LIBRARY</div>
+      <h1 id="pageTitle">كل أعمالك المفضلة، <span>في مكان واحد.</span></h1>
+      <p>مكتبة مرتبة لأفلامك ومسلسلاتك وأنميك. ابحث بسرعة، استعرض حسب النوع والسنة، وافتح صفحة العمل مباشرة على 1MoreSeed.</p>
+      <div class="hero-bottom">
+        <span class="hero-caption"><strong>بحث سريع</strong> · تصنيفات مرنة · روابط مباشرة</span>
+        <span class="hero-divider" aria-hidden="true"></span>
+        <span class="hero-caption">واجهة عربية بالكامل</span>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="poster-orbit"></div>
+      <div class="poster-stack">
+        <div class="poster poster-one"><span class="poster-mark">01</span><span class="poster-label">CINEMA</span></div>
+        <div class="poster poster-two"><span class="poster-mark">02</span><span class="poster-label">SERIES</span></div>
+        <div class="poster poster-three"><span class="poster-mark">03</span><span class="poster-label">ANIME</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="إحصائيات القائمة">
+    <div class="stat">
+      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M17 9h4M3 15h4M17 15h4"/></svg></span>
+      <span class="stat-copy"><b id="total">0</b><span>إجمالي الأعمال المتبقية</span></span>
+    </div>
+    <div class="stat">
+      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span>
+      <span class="stat-copy"><b id="movies">0</b><span>أفلام</span></span>
+    </div>
+    <div class="stat">
+      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M16 4v16M3 9h5M16 9h5M3 15h5M16 15h5"/></svg></span>
+      <span class="stat-copy"><b id="series">0</b><span>مسلسلات</span></span>
+    </div>
+    <div class="stat">
+      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M16 9h4M4 15h4M16 15h4"/><path d="m10 10 4 2-4 2z"/></svg></span>
+      <span class="stat-copy"><b id="anime">0</b><span>أنمي</span></span>
+    </div>
+  </section>
+
+  <section class="add-panel" aria-label="إضافة عمل جديد">
+    <div class="add-head">
+      <div class="add-title-wrap">
+        <span class="add-heading-icon" aria-hidden="true">＋</span>
+        <div><h2>أضف عملًا جديدًا</h2><small>اكتب الاسم وسيحاول النظام تحديد النوع وسنة الإصدار تلقائيًا.</small></div>
+      </div>
+    </div>
+    <form class="add-form" id="addForm">
+      <input class="add-input" id="addTitle" type="text" maxlength="140" required placeholder="اسم الفيلم أو المسلسل أو الأنمي" autocomplete="off" aria-label="اسم العمل">
+      <select class="add-select" id="addKind" aria-label="نوع العمل — تلقائي">
+        <option value="">النوع: تلقائي</option>
+        <option value="فيلم">فيلم</option><option value="مسلسل">مسلسل</option><option value="انمي">أنمي</option>
+      </select>
+      <select class="add-select" id="addYear" aria-label="سنة الإصدار — تلقائي">
+
+      <option value="">السنة: تلقائي</option>
+      <option value="2026">2026</option>
+      <option value="2025">2025</option>
+      <option value="2024">2024</option>
+      <option value="2023">2023</option>
+      <option value="2022">2022</option>
+      <option value="2021">2021</option>
+      <option value="2020">2020</option>
+      <option value="2019">2019</option>
+      <option value="2018">2018</option>
+      <option value="2017">2017</option>
+      <option value="2016">2016</option>
+      <option value="2015">2015</option>
+      <option value="2014">2014</option>
+      <option value="2013">2013</option>
+      <option value="2012">2012</option>
+      <option value="2011">2011</option>
+      <option value="2010">2010</option>
+      <option value="2009">2009</option>
+      <option value="2008">2008</option>
+      <option value="2007">2007</option>
+      <option value="2006">2006</option>
+      <option value="2005">2005</option>
+      <option value="2004">2004</option>
+      <option value="2003">2003</option>
+      <option value="2002">2002</option>
+      <option value="2001">2001</option>
+      <option value="2000">2000</option>
+      <option value="1999">1999</option>
+      <option value="1998">1998</option>
+      <option value="1997">1997</option>
+      <option value="1996">1996</option>
+      <option value="1995">1995</option>
+      <option value="1994">1994</option>
+      <option value="1993">1993</option>
+      <option value="1992">1992</option>
+      <option value="1991">1991</option>
+      <option value="1990">1990</option>
+      <option value="1989">1989</option>
+      <option value="1988">1988</option>
+      <option value="1987">1987</option>
+      <option value="1986">1986</option>
+      <option value="1985">1985</option>
+      <option value="1984">1984</option>
+      <option value="1983">1983</option>
+      <option value="1982">1982</option>
+      <option value="1981">1981</option>
+      <option value="1980">1980</option>
+      <option value="1979">1979</option>
+      <option value="1978">1978</option>
+      <option value="1977">1977</option>
+      <option value="1976">1976</option>
+      <option value="1975">1975</option>
+      <option value="1974">1974</option>
+      <option value="1973">1973</option>
+      <option value="1972">1972</option>
+      <option value="1971">1971</option>
+      <option value="1970">1970</option>
+      <option value="1969">1969</option>
+      <option value="1968">1968</option>
+      <option value="1967">1967</option>
+      <option value="1966">1966</option>
+      <option value="1965">1965</option>
+      <option value="1964">1964</option>
+      <option value="1963">1963</option>
+      <option value="1962">1962</option>
+      <option value="1961">1961</option>
+      <option value="1960">1960</option>
+      <option value="1959">1959</option>
+      <option value="1958">1958</option>
+      <option value="1957">1957</option>
+      <option value="1956">1956</option>
+      <option value="1955">1955</option>
+      <option value="1954">1954</option>
+      <option value="1953">1953</option>
+      <option value="1952">1952</option>
+      <option value="1951">1951</option>
+      <option value="1950">1950</option>
+      <option value="1949">1949</option>
+      <option value="1948">1948</option>
+      <option value="1947">1947</option>
+      <option value="1946">1946</option>
+      <option value="1945">1945</option>
+      <option value="1944">1944</option>
+      <option value="1943">1943</option>
+      <option value="1942">1942</option>
+      <option value="1941">1941</option>
+      <option value="1940">1940</option>
+      <option value="1939">1939</option>
+      <option value="1938">1938</option>
+      <option value="1937">1937</option>
+      <option value="1936">1936</option>
+      <option value="1935">1935</option>
+      <option value="1934">1934</option>
+      <option value="1933">1933</option>
+      <option value="1932">1932</option>
+      <option value="1931">1931</option>
+      <option value="1930">1930</option>
+      <option value="1929">1929</option>
+      <option value="1928">1928</option>
+      <option value="1927">1927</option>
+      <option value="1926">1926</option>
+      <option value="1925">1925</option>
+      <option value="1924">1924</option>
+      <option value="1923">1923</option>
+      <option value="1922">1922</option>
+      <option value="1921">1921</option>
+      <option value="1920">1920</option>
+      <option value="1919">1919</option>
+      <option value="1918">1918</option>
+      <option value="1917">1917</option>
+      <option value="1916">1916</option>
+      <option value="1915">1915</option>
+      <option value="1914">1914</option>
+      <option value="1913">1913</option>
+      <option value="1912">1912</option>
+      <option value="1911">1911</option>
+      <option value="1910">1910</option>
+      <option value="1909">1909</option>
+      <option value="1908">1908</option>
+      <option value="1907">1907</option>
+      <option value="1906">1906</option>
+      <option value="1905">1905</option>
+      <option value="1904">1904</option>
+      <option value="1903">1903</option>
+      <option value="1902">1902</option>
+      <option value="1901">1901</option>
+      <option value="1900">1900</option>
+    
+      </select>
+      <button class="add-lookup" id="lookupBtn" type="button">تحديد النوع والسنة</button>
+      <input class="add-input" id="addSlug" type="text" maxlength="140" placeholder="تصحيح اسم الرابط (اختياري)" aria-label="اسم الرابط المخصص" autocomplete="off">
+      <button class="add-submit" id="addSubmit" type="submit">إضافة وفتح الصفحة <span aria-hidden="true">↗</span></button>
+    </form>
+    <div class="add-feedback">
+      <div class="add-hint" id="lookupStatus" aria-live="polite">اكتب اسم العمل، وسيبحث النظام تلقائيًا عن بياناته. السنة والنوع يظهران هنا دون الحاجة لإدخالهما يدويًا.</div>
+      <div class="add-hint" id="addPreview" dir="ltr">الرابط المباشر سيظهر بعد التعرف على العمل.</div>
+    </div>
+    <div class="match-list" id="matchList" hidden></div>
+    <div class="add-footnote">التعرف على الاسم والنوع والسنة يتم تلقائيًا من قواعد بيانات الأفلام والمسلسلات والأنمي (Wikidata وAniList). قد تختلف سنة الرابط في 1MoreSeed عن سنة الإصدار في بعض الصفحات. الأنمي يستخدم مسار <code>/series/</code>.</div>
+  </section>
+
+  <section class="library-layout" aria-label="مكتبة الأعمال">
+    <aside class="filter-panel">
+      <div class="panel-heading"><h2>تصفّح المكتبة</h2><small>فلترة النتائج</small></div>
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span>
+        <input class="search" id="search" type="search" placeholder="ابحث بالاسم أو السنة..." autocomplete="off" aria-label="البحث في القائمة">
+      </div>
+      <div class="control-group">
+        <div class="control-label"><strong>نوع العمل</strong><span>اختر تصنيفًا</span></div>
+        <div class="filters" role="group" aria-label="تصفية حسب النوع">
+          <button class="filter active" data-filter="الكل" type="button">الكل</button>
+          <button class="filter" data-filter="فيلم" type="button">أفلام</button>
+          <button class="filter" data-filter="مسلسل" type="button">مسلسلات</button>
+          <button class="filter" data-filter="انمي" type="button">أنمي</button>
+          <button class="filter" data-filter="غير محدد" type="button">تحتاج مراجعة</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <div class="control-label"><strong>سنة الإصدار</strong><span>تتغير حسب النوع</span></div>
+        <div class="yearbar" id="years"></div>
+      </div>
+      <div class="control-group">
+        <button class="action restore" id="restore" type="button" hidden>استعادة المحذوف (<span id="removedCount">0</span>)</button>
+      </div>
+    </aside>
+
+    <section class="results-panel" aria-label="نتائج القائمة">
+      <div class="results-heading">
+        <div class="results-title"><span class="results-eyebrow">YOUR COLLECTION</span><h2>أعمالك</h2><span class="results-subtitle">افتح صفحة العمل أو عدّل رابطه من هنا.</span></div>
+        <span class="results-context">قائمة 1MoreSeed</span>
+      </div>
+      <section class="grid" id="list"></section>
+      <div class="empty" id="empty">لا توجد نتائج مطابقة.</div>
+    </section>
+  </section>
+
+  <footer class="foot">قائمة شخصية للأفلام والمسلسلات والأنمي · تعمل كصفحة ثابتة دون خادم أو خطوات بناء.</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+let masterItems = [{"id":0,"title":"Wild Horse Nine","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"https://1moreseed.org/movies/wild-horse-nine-2026","status":"verified","statusText":"رابط مباشر مؤكد من المستخدم","note":"رابط مباشر أرسلته للتحقق.","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/wild-horse-nine-2026"}],"urlVerified":true,"years":[2026]},{"id":1,"title":"Fjord","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/fjord-2026"}],"urlVerified":false,"years":[2026]},{"id":2,"title":"Clayface","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/clayface-2026"}],"urlVerified":false,"years":[2026]},{"id":3,"title":"Citizen Vigilante","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/citizen-vigilante-2026"}],"urlVerified":false,"years":[2026]},{"id":4,"title":"Digger","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/digger-2026"}],"urlVerified":false,"years":[2026]},{"id":5,"title":"Date Night","kind":"فيلم","year":2010,"yearLabel":"2010","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/date-night-2010"}],"urlVerified":false,"years":[2010]},{"id":6,"title":"Murder Mystery","kind":"فيلم","year":2019,"yearLabel":"2019","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/murder-mystery-2019"}],"urlVerified":false,"years":[2019]},{"id":7,"title":"Kiss Kiss Bang Bang","kind":"فيلم","year":2005,"yearLabel":"2005","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/kiss-kiss-bang-bang-2005"}],"urlVerified":false,"years":[2005]},{"id":8,"title":"His Three Daughters","kind":"فيلم","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/his-three-daughters-2023"}],"urlVerified":false,"years":[2023]},{"id":9,"title":"Love of Your Life","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/love-of-your-life-2026"}],"urlVerified":false,"years":[2026]},{"id":10,"title":"Sense and Sensibility","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/sense-and-sensibility-2026"}],"urlVerified":false,"years":[2026]},{"id":11,"title":"Possible Love","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/possible-love-2026"}],"urlVerified":false,"years":[2026]},{"id":12,"title":"Tenzing","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/tenzing-2026"}],"urlVerified":false,"years":[2026]},{"id":13,"title":"Apollo 13","kind":"فيلم","year":1995,"yearLabel":"1995","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/apollo-13-1995"}],"urlVerified":false,"years":[1995]},{"id":14,"title":"Verity","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/verity-2026"}],"urlVerified":false,"years":[2026]},{"id":15,"title":"The Strangers: Chapter 1","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-strangers-chapter-1-2024"}],"urlVerified":false,"years":[2024]},{"id":16,"title":"The Watchers","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-watchers-2024"}],"urlVerified":false,"years":[2024]},{"id":17,"title":"JFK","kind":"فيلم","year":1991,"yearLabel":"1991","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/jfk-1991"}],"urlVerified":false,"years":[1991]},{"id":18,"title":"Instant Family","kind":"فيلم","year":2018,"yearLabel":"2018","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/instant-family-2018"}],"urlVerified":false,"years":[2018]},{"id":19,"title":"The Goat Life","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-goat-life-2024"}],"urlVerified":false,"years":[2024]},{"id":20,"title":"Mothers' Instinct","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/mothers-instinct-2024"}],"urlVerified":false,"years":[2024]},{"id":21,"title":"Challengers","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/challengers-2024"}],"urlVerified":false,"years":[2024]},{"id":22,"title":"The Lobster","kind":"فيلم","year":2015,"yearLabel":"2015","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-lobster-2015"}],"urlVerified":false,"years":[2015]},{"id":23,"title":"The Killing of a Sacred Deer","kind":"فيلم","year":2017,"yearLabel":"2017","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-killing-of-a-sacred-deer-2017"}],"urlVerified":false,"years":[2017]},{"id":24,"title":"Moon","kind":"فيلم","year":2009,"yearLabel":"2009","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/moon-2009"}],"urlVerified":false,"years":[2009]},{"id":25,"title":"Tag","kind":"فيلم","year":2018,"yearLabel":"2018","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/tag-2018"}],"urlVerified":false,"years":[2018]},{"id":26,"title":"Michael","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/michael-2026"}],"urlVerified":false,"years":[2026]},{"id":27,"title":"Vacation","kind":"فيلم","year":2015,"yearLabel":"2015","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/vacation-2015"}],"urlVerified":false,"years":[2015]},{"id":28,"title":"Licorice Pizza","kind":"فيلم","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/licorice-pizza-2021"}],"urlVerified":false,"years":[2021]},{"id":29,"title":"Nuremberg","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/nuremberg-2025"}],"urlVerified":false,"years":[2025]},{"id":30,"title":"Sentimental Value","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/sentimental-value-2025"}],"urlVerified":false,"years":[2025]},{"id":31,"title":"Jay Kelly","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/jay-kelly-2025"}],"urlVerified":false,"years":[2025]},{"id":32,"title":"Nightmare Alley","kind":"فيلم","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/nightmare-alley-2021"}],"urlVerified":false,"years":[2021]},{"id":33,"title":"Now You See Me","kind":"فيلم","year":2013,"yearLabel":"2013","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/now-you-see-me-2013"}],"urlVerified":false,"years":[2013]},{"id":34,"title":"Rental Family","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/rental-family-2025"}],"urlVerified":false,"years":[2025]},{"id":35,"title":"Hot Fuzz","kind":"فيلم","year":2007,"yearLabel":"2007","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/hot-fuzz-2007"}],"urlVerified":false,"years":[2007]},{"id":36,"title":"Mystic River","kind":"فيلم","year":2003,"yearLabel":"2003","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/mystic-river-2003"}],"urlVerified":false,"years":[2003]},{"id":37,"title":"Punch-Drunk Love","kind":"فيلم","year":2002,"yearLabel":"2002","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/punch-drunk-love-2002"}],"urlVerified":false,"years":[2002]},{"id":38,"title":"Magnolia","kind":"فيلم","year":1999,"yearLabel":"1999","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/magnolia-1999"}],"urlVerified":false,"years":[1999]},{"id":39,"title":"Past Lives","kind":"فيلم","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/past-lives-2023"}],"urlVerified":false,"years":[2023]},{"id":40,"title":"Slumdog Millionaire","kind":"فيلم","year":2008,"yearLabel":"2008","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/slumdog-millionaire-2008"}],"urlVerified":false,"years":[2008]},{"id":41,"title":"Sicario","kind":"فيلم","year":2015,"yearLabel":"2015","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/sicario-2015"}],"urlVerified":false,"years":[2015]},{"id":42,"title":"Hard Candy","kind":"فيلم","year":2005,"yearLabel":"2005","verifiedUrl":"https://1moreseed.org/movies/hard-candy-2006","status":"verified","statusText":"رابط مباشر مؤكد من المستخدم","note":"السنة المعروضة للعمل 2005، بينما رابط صفحة 1MoreSeed الذي أرسلته ينتهي بـ2006. لذلك فصلت سنة العمل عن سنة الرابط.","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/hard-candy-2006"}],"urlVerified":true,"years":[2005]},{"id":43,"title":"Sleep Tight","kind":"فيلم","year":2011,"yearLabel":"2011","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/sleep-tight-2011"}],"urlVerified":false,"years":[2011]},{"id":44,"title":"Nosferatu","kind":"فيلم","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/nosferatu-2024"}],"urlVerified":false,"years":[2024]},{"id":45,"title":"Nonnas","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/nonnas-2025"}],"urlVerified":false,"years":[2025]},{"id":46,"title":"Kill Bill: The Whole Bloody Affair","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/kill-bill-the-whole-bloody-affair-2025"}],"urlVerified":false,"years":[2025]},{"id":47,"title":"The Body (El cuerpo)","kind":"فيلم","year":2012,"yearLabel":"2012","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-body-el-cuerpo-2012"}],"urlVerified":false,"years":[2012]},{"id":48,"title":"The Nice Guys","kind":"فيلم","year":2016,"yearLabel":"2016","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-nice-guys-2016"}],"urlVerified":false,"years":[2016]},{"id":49,"title":"The Other Guys","kind":"فيلم","year":2010,"yearLabel":"2010","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-other-guys-2010"}],"urlVerified":false,"years":[2010]},{"id":50,"title":"Kubo and the Two Strings","kind":"فيلم","year":2016,"yearLabel":"2016","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/kubo-and-the-two-strings-2016"}],"urlVerified":false,"years":[2016]},{"id":51,"title":"We're the Millers","kind":"فيلم","year":2013,"yearLabel":"2013","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/were-the-millers-2013"}],"urlVerified":false,"years":[2013]},{"id":52,"title":"Five Nights at Freddy's 2","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/five-nights-at-freddys-2-2025"}],"urlVerified":false,"years":[2025]},{"id":53,"title":"The Smashing Machine","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-smashing-machine-2025"}],"urlVerified":false,"years":[2025]},{"id":54,"title":"After the Hunt","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/after-the-hunt-2025"}],"urlVerified":false,"years":[2025]},{"id":55,"title":"Die My Love","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/die-my-love-2025"}],"urlVerified":false,"years":[2025]},{"id":56,"title":"The Intouchables","kind":"فيلم","year":2011,"yearLabel":"2011","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-intouchables-2011"}],"urlVerified":false,"years":[2011]},{"id":57,"title":"The Fantastic Four: First Steps","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-fantastic-four-first-steps-2025"}],"urlVerified":false,"years":[2025]},{"id":58,"title":"The Perks of Being a Wallflower","kind":"فيلم","year":2012,"yearLabel":"2012","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-perks-of-being-a-wallflower-2012"}],"urlVerified":false,"years":[2012]},{"id":59,"title":"Easy A","kind":"فيلم","year":2010,"yearLabel":"2010","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/easy-a-2010"}],"urlVerified":false,"years":[2010]},{"id":60,"title":"Wake Up Dead Man: A Knives Out Mystery","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/wake-up-dead-man-a-knives-out-mystery-2025"}],"urlVerified":false,"years":[2025]},{"id":61,"title":"The Ballad of Wallis Island","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-ballad-of-wallis-island-2025"}],"urlVerified":false,"years":[2025]},{"id":62,"title":"The Iron Claw","kind":"فيلم","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-iron-claw-2023"}],"urlVerified":false,"years":[2023]},{"id":63,"title":"The Master","kind":"فيلم","year":2012,"yearLabel":"2012","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-master-2012"}],"urlVerified":false,"years":[2012]},{"id":64,"title":"The Outlaws","kind":"فيلم","year":2017,"yearLabel":"2017","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/the-outlaws-2017"}],"urlVerified":false,"years":[2017]},{"id":65,"title":"برشامة","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"لا يوجد رابط صفحة مباشر محفوظ في النسخة السابقة؛ استخدم «حفظ رابط مباشر» بعد معرفة صفحة العمل.","pageLinks":[],"urlVerified":false,"years":[2026]},{"id":66,"title":"Chainsaw Man - The Movie: Reze Arc","kind":"فيلم","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"فيلم انمي","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/movies/chainsaw-man-the-movie-reze-arc-2025"}],"urlVerified":false,"years":[2025]},{"id":67,"title":"Sisu","kind":"فيلم","year":null,"yearLabel":"السنة غير محددة","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم قد يشير إلى الفيلم الأصلي أو الجزء الثاني؛ استخدم البحث واختر النتيجة المطابقة.","pageLinks":[{"label":"Sisu: Road to Revenge (2025)","url":"https://1moreseed.org/movies/sisu-road-to-revenge-2025"},{"label":"Sisu (2022)","url":"https://1moreseed.org/movies/sisu-2022"}],"urlVerified":false,"years":[2022,2025]},{"id":68,"title":"Scary Movie","kind":"فيلم","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"توجد عدة أجزاء من السلسلة؛ البحث بالاسم يساعد على اختيار الجزء الصحيح.","pageLinks":[{"label":"Scary Movie (2026)","url":"https://1moreseed.org/movies/scary-movie-2026"}],"urlVerified":false,"years":[2026]},{"id":69,"title":"Harold","kind":"غير محدد","year":null,"yearLabel":"السنة غير محددة","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم في المفضّلة غير مكتمل، لذلك لم يكن له رابط صفحة مباشر في النسخة السابقة. احفظ الرابط الصحيح بعد تحديد اسم العمل الكامل.","pageLinks":[],"urlVerified":false,"years":[]},{"id":70,"title":"Wild Wild Country","kind":"مسلسل","year":2018,"yearLabel":"2018","verifiedUrl":"https://1moreseed.org/series/wild-wild-country-2018","status":"verified","statusText":"رابط مباشر مؤكد من المستخدم","note":"رابط مباشر أرسلته للتحقق.","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/wild-wild-country-2018"}],"urlVerified":true,"years":[2018]},{"id":71,"title":"Carrie","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/carrie-2026"}],"urlVerified":false,"years":[2026]},{"id":72,"title":"Bates Motel","kind":"مسلسل","year":2013,"yearLabel":"2013","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/bates-motel-2013"}],"urlVerified":false,"years":[2013]},{"id":73,"title":"Crystal Lake","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/crystal-lake-2026"}],"urlVerified":false,"years":[2026]},{"id":74,"title":"Beef","kind":"مسلسل","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/beef-2023"}],"urlVerified":false,"years":[2023]},{"id":75,"title":"Fleabag","kind":"مسلسل","year":2016,"yearLabel":"2016","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/fleabag-2016"}],"urlVerified":false,"years":[2016]},{"id":76,"title":"Stranger Things","kind":"مسلسل","year":2016,"yearLabel":"2016","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/stranger-things-2016"}],"urlVerified":false,"years":[2016]},{"id":77,"title":"Notes from the Last Row","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/notes-from-the-last-row-2026"}],"urlVerified":false,"years":[2026]},{"id":78,"title":"The Beast in Me","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/the-beast-in-me-2025"}],"urlVerified":false,"years":[2025]},{"id":79,"title":"Poker Face","kind":"مسلسل","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/poker-face-2023"}],"urlVerified":false,"years":[2023]},{"id":80,"title":"Chapelwaite","kind":"مسلسل","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/chapelwaite-2021"}],"urlVerified":false,"years":[2021]},{"id":81,"title":"You","kind":"مسلسل","year":2018,"yearLabel":"2018","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/you-2018"}],"urlVerified":false,"years":[2018]},{"id":82,"title":"Fallout","kind":"مسلسل","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/fallout-2024"}],"urlVerified":false,"years":[2024]},{"id":83,"title":"The Night Manager","kind":"مسلسل","year":2016,"yearLabel":"2016","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/the-night-manager-2016"}],"urlVerified":false,"years":[2016]},{"id":84,"title":"Ripley","kind":"مسلسل","year":2024,"yearLabel":"2024","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/ripley-2024"}],"urlVerified":false,"years":[2024]},{"id":85,"title":"Warrior","kind":"مسلسل","year":2019,"yearLabel":"2019","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/warrior-2019"}],"urlVerified":false,"years":[2019]},{"id":86,"title":"True Detective","kind":"مسلسل","year":2014,"yearLabel":"2014","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/true-detective-2014"}],"urlVerified":false,"years":[2014]},{"id":87,"title":"Ragnarok","kind":"مسلسل","year":2020,"yearLabel":"2020","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/ragnarok-2020"}],"urlVerified":false,"years":[2020]},{"id":88,"title":"The Terror","kind":"مسلسل","year":2018,"yearLabel":"2018","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/the-terror-2018"}],"urlVerified":false,"years":[2018]},{"id":89,"title":"The Killing","kind":"مسلسل","year":2011,"yearLabel":"2011","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/the-killing-2011"}],"urlVerified":false,"years":[2011]},{"id":90,"title":"Mouse","kind":"مسلسل","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/mouse-2021"}],"urlVerified":false,"years":[2021]},{"id":91,"title":"Industry","kind":"مسلسل","year":2020,"yearLabel":"2020","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/industry-2020"}],"urlVerified":false,"years":[2020]},{"id":92,"title":"Scenes from a Marriage","kind":"مسلسل","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/scenes-from-a-marriage-2021"}],"urlVerified":false,"years":[2021]},{"id":93,"title":"Defending Jacob","kind":"مسلسل","year":2020,"yearLabel":"2020","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/defending-jacob-2020"}],"urlVerified":false,"years":[2020]},{"id":94,"title":"La Mante","kind":"مسلسل","year":2017,"yearLabel":"2017","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/la-mante-2017"}],"urlVerified":false,"years":[2017]},{"id":95,"title":"Alias Grace","kind":"مسلسل","year":2017,"yearLabel":"2017","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/alias-grace-2017"}],"urlVerified":false,"years":[2017]},{"id":96,"title":"Pachinko","kind":"مسلسل","year":2022,"yearLabel":"2022","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/pachinko-2022"}],"urlVerified":false,"years":[2022]},{"id":97,"title":"Tokyo Vice","kind":"مسلسل","year":2022,"yearLabel":"2022","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/tokyo-vice-2022"}],"urlVerified":false,"years":[2022]},{"id":98,"title":"His & Hers","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/his-and-hers-2026"}],"urlVerified":false,"years":[2026]},{"id":99,"title":"Death Lightning","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/death-lightning-2025"}],"urlVerified":false,"years":[2025]},{"id":100,"title":"Jeffrey Epstein: Filthy Rich","kind":"مسلسل","year":2020,"yearLabel":"2020","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/jeffrey-epstein-filthy-rich-2020"}],"urlVerified":false,"years":[2020]},{"id":101,"title":"Sweet Home","kind":"مسلسل","year":2020,"yearLabel":"2020","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/sweet-home-2020"}],"urlVerified":false,"years":[2020]},{"id":102,"title":"Undercover Miss Hong","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/undercover-miss-hong-2026"}],"urlVerified":false,"years":[2026]},{"id":103,"title":"Pluribus","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/pluribus-2025"}],"urlVerified":false,"years":[2025]},{"id":104,"title":"Gomorrah","kind":"مسلسل","year":2014,"yearLabel":"2014","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/gomorrah-2014"}],"urlVerified":false,"years":[2014]},{"id":105,"title":"Hellbound","kind":"مسلسل","year":2021,"yearLabel":"2021","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/hellbound-2021"}],"urlVerified":false,"years":[2021]},{"id":106,"title":"Mad Men","kind":"مسلسل","year":2007,"yearLabel":"2007","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/mad-men-2007"}],"urlVerified":false,"years":[2007]},{"id":107,"title":"Californication","kind":"مسلسل","year":2007,"yearLabel":"2007","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/californication-2007"}],"urlVerified":false,"years":[2007]},{"id":108,"title":"Oz","kind":"مسلسل","year":1997,"yearLabel":"1997","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/oz-1997"}],"urlVerified":false,"years":[1997]},{"id":109,"title":"Black Rabbit","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/black-rabbit-2025"}],"urlVerified":false,"years":[2025]},{"id":110,"title":"Task","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/task-2025"}],"urlVerified":false,"years":[2025]},{"id":111,"title":"Paradise","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/paradise-2025"}],"urlVerified":false,"years":[2025]},{"id":112,"title":"From","kind":"مسلسل","year":2022,"yearLabel":"2022","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"فيه رابط اسمه ناقص اعتبرته نفس المسلسل","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/from-2022"}],"urlVerified":false,"years":[2022]},{"id":113,"title":"Berlin","kind":"مسلسل","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"Berlin and the Jewels of Paris","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/berlin-2023"}],"urlVerified":false,"years":[2023]},{"id":114,"title":"A Murder at the End of the World","kind":"مسلسل","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/a-murder-at-the-end-of-the-world-2023"}],"urlVerified":false,"years":[2023]},{"id":115,"title":"A Knight of the Seven Kingdoms","kind":"مسلسل","year":2026,"yearLabel":"2026","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/a-knight-of-the-seven-kingdoms-2026"}],"urlVerified":false,"years":[2026]},{"id":116,"title":"It: Welcome to Derry","kind":"مسلسل","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"الاسم كان مختصر في الرابط","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/it-welcome-to-derry-2025"}],"urlVerified":false,"years":[2025]},{"id":117,"title":"Fool Night","kind":"انمي","year":2026,"yearLabel":"2026","verifiedUrl":"https://1moreseed.org/series/fool-night-2026","status":"verified","statusText":"رابط مباشر مؤكد من المستخدم","note":"أنمي، لكن تصنيفه في مسار الموقع هو series.","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/fool-night-2026"}],"urlVerified":true,"years":[2026]},{"id":118,"title":"Shingeki no Kyojin","kind":"انمي","year":2013,"yearLabel":"2013","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/shingeki-no-kyojin-2013"}],"urlVerified":false,"years":[2013]},{"id":119,"title":"Oshi no Ko","kind":"انمي","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/oshi-no-ko-2023"}],"urlVerified":false,"years":[2023]},{"id":120,"title":"Gachiakuta","kind":"انمي","year":2025,"yearLabel":"2025","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/gachiakuta-2025"}],"urlVerified":false,"years":[2025]},{"id":121,"title":"Sousou no Frieren","kind":"انمي","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/sousou-no-frieren-2023"}],"urlVerified":false,"years":[2023]},{"id":122,"title":"Kusuriya no Hitorigoto","kind":"انمي","year":2023,"yearLabel":"2023","verifiedUrl":"","status":"needs_check","statusText":"يحتاج تحديد الرابط الصحيح","note":"","pageLinks":[{"label":"فتح الصفحة المباشرة","url":"https://1moreseed.org/series/kusuriya-no-hitorigoto-2023"}],"urlVerified":false,"years":[2023]}];
+const list = document.getElementById('list');
+const search = document.getElementById('search');
+const yearBar = document.getElementById('years');
+const restoreBtn = document.getElementById('restore');
+const removedCountEl = document.getElementById('removedCount');
+const toast = document.getElementById('toast');
+const REMOVE_KEY = 'oneMoreSeedWatchlistRemoved_v3';
+const LINKS_KEY = 'oneMoreSeedWatchlistCustomLinks_v1';
+const ADDED_KEY = 'oneMoreSeedWatchlistAdded_v1';
+let removed = new Set();
+let customLinks = {};
+let activeKind = 'الكل';
+let activeYear = 'all';
+let lastRemovedId = null;
+let toastTimer = null;
+try {
+  const saved = localStorage.getItem(REMOVE_KEY) || localStorage.getItem('oneMoreSeedWatchlistRemoved_v2');
+  if (saved) removed = new Set(JSON.parse(saved));
+  const savedLinks = localStorage.getItem(LINKS_KEY);
+  if (savedLinks) customLinks = JSON.parse(savedLinks) || {};
+  const savedAdded = localStorage.getItem(ADDED_KEY);
+  if (savedAdded) {
+    const addedItems = JSON.parse(savedAdded);
+    if (Array.isArray(addedItems)) {
+      const known = new Set(masterItems.map(x => String(x.id)));
+      for (const item of addedItems) if (item && item.id != null && !known.has(String(item.id))) masterItems.push(item);
+    }
+  }
+} catch (e) {}
+function persistRemoved(){try{localStorage.setItem(REMOVE_KEY,JSON.stringify([...removed]));return true;}catch(e){return false;}}
+function persistLinks(){try{localStorage.setItem(LINKS_KEY,JSON.stringify(customLinks));return true;}catch(e){return false;}}
+function persistAdded(){try{const added=masterItems.filter(x=>x.isUserAdded);localStorage.setItem(ADDED_KEY,JSON.stringify(added));return true;}catch(e){return false;}}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function currentItems(){return masterItems.filter(x=>!removed.has(String(x.id)));}
+function urlFor(x){const pages=x.pageLinks||[];return customLinks[String(x.id)] || x.verifiedUrl || (pages[0]&&pages[0].url) || '';}
+function updateStats(){const a=currentItems();document.getElementById('total').textContent=a.length;document.getElementById('movies').textContent=a.filter(x=>x.kind==='فيلم').length;document.getElementById('series').textContent=a.filter(x=>x.kind==='مسلسل').length;document.getElementById('anime').textContent=a.filter(x=>x.kind==='انمي').length;removedCountEl.textContent=removed.size;restoreBtn.hidden=removed.size===0;}
+function itemsForActiveKind(){
+  return currentItems().filter(x => activeKind==='الكل' || (activeKind==='غير محدد' ? (x.status==='needs_check' && x.kind==='غير محدد') : x.kind===activeKind));
+}
+function renderYearButtons(){
+  // Year counts are scoped to the currently selected category, not the whole library.
+  const scoped=itemsForActiveKind();
+  const counts=new Map();
+  for(const x of scoped){
+    const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);
+    for(const y of ys) counts.set(String(y),(counts.get(String(y))||0)+1);
+  }
+  const years=[...counts.keys()].sort((a,b)=>Number(b)-Number(a));
+  const unknown=scoped.filter(x=>!(x.years&&x.years.length)&&!x.year).length;
+  // If the previous category's year is not present in this category, clear it.
+  if(activeYear!=='all' && activeYear!=='unknown' && !counts.has(String(activeYear))) activeYear='all';
+  if(activeYear==='unknown' && !unknown) activeYear='all';
+  const buttons=[`<button class="yearbtn ${activeYear==='all'?'active':''}" data-year="all">كل السنوات <span>${scoped.length}</span></button>`];
+  for(const y of years) buttons.push(`<button class="yearbtn ${activeYear===y?'active':''}" data-year="${y}">${y} <span>${counts.get(y)}</span></button>`);
+  if(unknown) buttons.push(`<button class="yearbtn ${activeYear==='unknown'?'active':''}" data-year="unknown">بدون سنة <span>${unknown}</span></button>`);
+  yearBar.innerHTML=buttons.join('');
+}
+
+function render(){updateStats();renderYearButtons();const q=search.value.trim().toLocaleLowerCase();const shown=itemsForActiveKind().filter(x=>{const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);const yearOK=activeYear==='all'||(activeYear==='unknown'?!ys.length:ys.map(String).includes(activeYear));const hay=(x.title+' '+x.kind+' '+ys.join(' ')+' '+(x.year||'')+' '+(x.note||'')).toLocaleLowerCase();return yearOK&&(!q||hay.includes(q));});list.innerHTML=shown.map(x=>{const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);const link=urlFor(x);const hasDirect=!!link;const isCustom=!!customLinks[String(x.id)];const pages=isCustom?[{label:'فتح الصفحة المحفوظة',url:link}]:(x.pageLinks||[]);const statusClass=hasDirect?'status':'status warning';const typeLabel=x.kind==='غير محدد'?'يحتاج تحديد':x.kind;const direct=pages.map((p,i)=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(pages.length>1?p.label:'فتح صفحة العمل')} ↗</a>`).join('');const siteSearch='';const edit=`<button class="editlink" type="button" data-edit="${x.id}">${(isCustom||x.isUserAdded)?'تعديل الرابط':'حفظ رابط مباشر'}</button>`;const years=ys.length?ys.join(' / '):'السنة غير محددة';const linkStatus=isCustom?'رابط مباشر محفوظ يدويًا':x.urlVerified?'رابط مباشر أرسلته أنت':(x.isUserAdded&&hasDirect)?'رابط مباشر مُنشأ من بياناتك — غير مختبر':hasDirect?'رابط مباشر من القائمة السابقة — غير مختبر':'لا يوجد رابط مباشر — أضفه يدويًا';return `<article class="item" data-id="${x.id}"><div class="main"><span class="name">${esc(x.title)}</span><div class="meta"><span class="tag">${esc(typeLabel)}</span><span class="tag">${esc(years)}</span><span class="${statusClass}">${linkStatus}</span></div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}<div class="links">${direct}${edit}</div></div><div class="actions"><button class="delete" type="button" data-remove="${x.id}" aria-label="حذف ${esc(x.title)}">🗑 حذف</button></div></article>`;}).join('');document.getElementById('empty').style.display=shown.length?'none':'block';}
+function showToast(message,undo=false){toast.innerHTML=esc(message)+(undo?' <button type="button" id="undo">تراجع</button>':'');toast.style.display='block';if(toastTimer)clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.style.display='none',6000);const undoBtn=document.getElementById('undo');if(undoBtn)undoBtn.addEventListener('click',()=>{if(lastRemovedId!==null){removed.delete(String(lastRemovedId));persistRemoved();lastRemovedId=null;render();toast.style.display='none';}});}
+list.addEventListener('click',e=>{const del=e.target.closest('[data-remove]');if(del){const id=String(del.dataset.remove);const item=masterItems.find(x=>String(x.id)===id);if(!item||!confirm(`حذف «${item.title}» من قائمتك؟`))return;removed.add(id);lastRemovedId=id;const ok=persistRemoved();render();showToast(ok?'تم حذف العمل وحفظ التغيير.':'تم الحذف في العرض الحالي فقط؛ التخزين غير متاح.',true);return;}const edit=e.target.closest('[data-edit]');if(edit){const id=String(edit.dataset.edit);const item=masterItems.find(x=>String(x.id)===id);if(!item)return;const current=urlFor(item);const pasted=prompt(`الصق رابط صفحة «${item.title}» الكامل من 1MoreSeed.\nمثال: https://1moreseed.org/movies/hard-candy-2006`,current||'https://1moreseed.org/');if(pasted===null)return;const value=pasted.trim();if(!value){delete customLinks[id];persistLinks();render();showToast('تم حذف الرابط المخصص والعودة إلى الرابط الأصلي الموجود في القائمة.');return;}try{const u=new URL(value);if(u.protocol!=='https:'||u.hostname!=='1moreseed.org'||u.pathname==='/'||u.pathname==='/home'){alert('الرابط يجب أن يكون صفحة عمل داخل 1moreseed.org، وليس الصفحة الرئيسية.');return;}customLinks[id]=u.href;const ok=persistLinks();render();showToast(ok?'تم حفظ الرابط المباشر لهذا العمل.':'حُفظ الرابط في الجلسة الحالية فقط؛ التخزين المحلي غير متاح.');}catch(err){alert('الرابط غير صالح. الصق الرابط الكامل الذي يبدأ بـ https://1moreseed.org/');}return;}});
+function arabicToLatinSlug(value){
+  const map={'ا':'a','أ':'a','إ':'i','آ':'a','ٱ':'a','ب':'b','ت':'t','ث':'th','ج':'j','ح':'h','خ':'kh','د':'d','ذ':'th','ر':'r','ز':'z','س':'s','ش':'sh','ص':'s','ض':'d','ط':'t','ظ':'z','ع':'a','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','ة':'a','و':'w','ؤ':'w','ي':'y','ى':'a','ئ':'y','ء':'','پ':'p','چ':'ch','ڤ':'v','گ':'g'};
+  return Array.from(String(value||'').normalize('NFKC').toLowerCase()).map(ch=>map[ch]??ch).join('')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/['’`]/g,'')
+    .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').replace(/-{2,}/g,'-');
+}
+function buildDirectUrl(title,kind,year,slugOverride){
+  const section=kind==='فيلم'?'movies':'series';
+  let slug=arabicToLatinSlug(slugOverride.trim()||title).replace(/-+$/,'');
+  if(!slug) throw new Error('تعذّر تكوين اسم الرابط؛ اكتب اسم الرابط المخصص.');
+  const suffix='-'+String(year);
+  if(!slug.endsWith(suffix)) slug+=suffix;
+  return `https://1moreseed.org/${section}/${slug}`;
+}
+const addTitleInput=document.getElementById('addTitle');
+const addKindSelect=document.getElementById('addKind');
+const addYearSelect=document.getElementById('addYear');
+const addSlugInput=document.getElementById('addSlug');
+const lookupStatus=document.getElementById('lookupStatus');
+const matchList=document.getElementById('matchList');
+const lookupBtn=document.getElementById('lookupBtn');
+const addSubmit=document.getElementById('addSubmit');
+let detectedCandidates=[];
+let selectedCandidate=null;
+let lookupSequence=0;
+let lookupTimer=null;
+let lookupBusy=false;
+
+function normalizeMediaTitle(v){
+  return String(v||'').normalize('NFKC').toLocaleLowerCase().replace(/&/g,' and ').replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
+}
+function claimIds(entity,property){
+  return (entity.claims?.[property]||[]).map(c=>c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+}
+function claimYear(entity,properties){
+  for(const prop of properties){
+    const claims=entity.claims?.[prop]||[];
+    for(const claim of claims){
+      const time=claim.mainsnak?.datavalue?.value?.time;
+      const m=typeof time==='string'?time.match(/[+-](\d{4})-/):null;
+      if(m){const y=Number(m[1]);if(y>=1880&&y<=2100)return y;}
+    }
+  }
+  return null;
+}
+function classifyWikidata(entity,description=''){
+  const p31=claimIds(entity,'P31');
+  const genres=claimIds(entity,'P136');
+  const labels=[description,entity.descriptions?.en?.value||''].join(' ').toLowerCase();
+  const isAnime=genres.includes('Q1107')||/\banime\b|japanese animated television|anime television/.test(labels);
+  const isFilm=p31.includes('Q11424')||/\b(film|movie|feature film)\b/.test(labels);
+  const isSeries=p31.includes('Q5398426')||p31.includes('Q15416')||p31.includes('Q1259759')||/\b(television series|tv series|web series|miniseries|anime series)\b/.test(labels);
+  if(isAnime)return 'انمي';
+  if(isFilm&&!isSeries)return 'فيلم';
+  if(isSeries)return 'مسلسل';
+  if(isFilm)return 'فيلم';
+  return null;
+}
+async function aniListLookup(query,sequence){
+  const gql=`query ($search: String!) { Page(perPage: 10) { media(search: $search, type: ANIME, isAdult: false) { id title { romaji english native } startDate { year } format genres description } } }`;
+  const response=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({query:gql,variables:{search:query}})});
+  if(!response.ok)throw new Error('AniList lookup failed');
+  const data=await response.json();
+  if(sequence!==lookupSequence)return [];
+  const mediaList=data.data?.Page?.media||[];
+  const normalized=normalizeMediaTitle(query);
+  return mediaList.map(media=>{
+    const names=[media.title?.english,media.title?.romaji,media.title?.native].filter(Boolean);
+    const exact=names.some(n=>normalizeMediaTitle(n)===normalized);
+    const title=names.find(n=>normalizeMediaTitle(n)===normalized)||media.title?.english||media.title?.romaji||media.title?.native;
+    if(!title||!media.startDate?.year)return null;
+    const score=exact?180:90;
+    return {id:`anilist-${media.id}`,title,description:`Anime ${media.format||''} · ${(media.genres||[]).slice(0,3).join(', ')}`,kind:'انمي',year:Number(media.startDate.year),score,exact,provider:'AniList'};
+  }).filter(Boolean).sort((a,b)=>b.score-a.score);
+}
+async function wikidataLookup(query,sequence){
+  const params=new URLSearchParams({action:'wbsearchentities',search:query,language:'en',uselang:'en',type:'item',limit:'10',format:'json',origin:'*'});
+  const searchUrl='https://www.wikidata.org/w/api.php?'+params.toString();
+  const searchResponse=await fetch(searchUrl,{headers:{Accept:'application/json'}});
+  if(!searchResponse.ok)throw new Error('تعذّر الاتصال بمصدر بيانات الأعمال.');
+  const searchData=await searchResponse.json();
+  if(sequence!==lookupSequence)return [];
+  const raw=(searchData.search||[]).slice(0,8);
+  const enriched=await Promise.all(raw.map(async result=>{
+    try{
+      const entityParams=new URLSearchParams({action:'wbgetentities',ids:result.id,props:'labels|descriptions|claims|aliases',languages:'en',format:'json',origin:'*'});
+      const response=await fetch('https://www.wikidata.org/w/api.php?'+entityParams.toString(),{headers:{Accept:'application/json'}});
+      if(!response.ok)return null;
+      const data=await response.json();
+      const entity=data.entities?.[result.id];
+      if(!entity||entity.missing!==undefined)return null;
+      const label=entity.labels?.en?.value||result.label||'';
+      const desc=entity.descriptions?.en?.value||result.description||'';
+      const kind=classifyWikidata(entity,desc);
+      const year=claimYear(entity,kind==='مسلسل'?['P580','P571','P577']:['P577','P580','P571']);
+      if(!kind||!year)return null;
+      const aliases=(entity.aliases?.en||[]).map(a=>a.value);
+      const normalized=normalizeMediaTitle(query);
+      const nameScore=normalizeMediaTitle(label)===normalized?100:aliases.some(a=>normalizeMediaTitle(a)===normalized)?96:normalizeMediaTitle(label).includes(normalized)||normalized.includes(normalizeMediaTitle(label))?72:0;
+      const searchScore=Number(result.score||0);
+      return {id:result.id,title:label,description:desc,kind,year,score:nameScore+searchScore,exact:nameScore>=96,provider:'Wikidata'};
+    }catch(e){return null;}
+  }));
+  const wikiResults=enriched.filter(Boolean);
+  let animeResults=[];
+  try{animeResults=await aniListLookup(query,sequence);}catch(e){/* Anime metadata source may be unavailable; keep Wikidata matches. */}
+  if(sequence!==lookupSequence)return [];
+  const combined=[...animeResults,...wikiResults].sort((a,b)=>b.score-a.score);
+  const unique=[];
+  const seen=new Set();
+  for(const item of combined){
+    const key=normalizeMediaTitle(item.title)+'|'+item.kind+'|'+item.year;
+    if(!seen.has(key)){seen.add(key);unique.push(item);}
+  }
+  return unique;
+}
+function routeYearFor(title,kind,releaseYear){
+  // Known 1MoreSeed catalog exception supplied by the user: the displayed film year is 2005,
+  // while the site's actual route ends in 2006.
+  const n=normalizeMediaTitle(title);
+  if(n==='hard candy'&&kind==='فيلم'&&releaseYear===2005)return 2006;
+  return releaseYear;
+}
+function buildDirectUrl(title,kind,year,slugOverride){
+  const section=kind==='فيلم'?'movies':'series';
+  let slug=arabicToLatinSlug((slugOverride||'').trim()||title).replace(/-+$/,'');
+  if(!slug) throw new Error('تعذّر تكوين اسم الرابط.');
+  const suffix='-'+String(year);
+  if(!slug.endsWith(suffix))slug+=suffix;
+  return `https://1moreseed.org/${section}/${slug}`;
+}
+function currentAddDetails(){
+  const kind=addKindSelect.value||(selectedCandidate?.kind||'');
+  const year=Number(addYearSelect.value)||(selectedCandidate?.year||0);
+  const title=addTitleInput.value.trim();
+  const canonical=selectedCandidate?.title||title;
+  const routeYear=year?routeYearFor(canonical,kind,year):0;
+  return {title,canonical,kind,year,routeYear,slug:addSlugInput.value.trim()};
+}
+function updateAddPreview(){
+  const d=currentAddDetails();
+  const preview=document.getElementById('addPreview');
+  if(!d.title||!d.kind||!d.year){preview.textContent='الرابط المباشر سيظهر بعد تحديد النوع والسنة تلقائيًا.';return;}
+  try{preview.textContent=buildDirectUrl(d.canonical,d.kind,d.routeYear,d.slug);}catch(err){preview.textContent=err.message;}
+}
+function applyDetectedCandidate(candidate){
+  selectedCandidate=candidate;
+  addKindSelect.value=candidate.kind;
+  addYearSelect.value=String(candidate.year);
+  lookupStatus.textContent=`تم التعرف تلقائيًا: ${candidate.title} — ${candidate.kind} — ${candidate.year} (${candidate.provider||'قاعدة البيانات'}). يمكنك الإضافة الآن أو تعديل النوع/السنة عند الضرورة.`;
+  matchList.hidden=true;matchList.innerHTML='';
+  updateAddPreview();
+}
+function renderCandidates(candidates){
+  matchList.innerHTML=candidates.map((c,i)=>`<button type="button" class="match-choice" data-candidate="${i}"><span><b>${esc(c.title)}</b><small>${esc(c.description||'')} · ${esc(c.kind)} · ${c.year}</small></span><em>اختيار</em></button>`).join('');
+  matchList.hidden=!candidates.length;
+  matchList.querySelectorAll('[data-candidate]').forEach(btn=>btn.addEventListener('click',()=>applyDetectedCandidate(candidates[Number(btn.dataset.candidate)])));
+}
+async function lookupAddTitle(manual=false){
+  const query=addTitleInput.value.trim();
+  if(query.length<2){lookupStatus.textContent='اكتب اسم العمل أولًا.';return false;}
+  const sequence=++lookupSequence;
+  lookupBusy=true;lookupBtn.disabled=true;lookupStatus.textContent='جارٍ تحديد نوع العمل وسنة الإصدار تلقائيًا…';
+  try{
+    const candidates=await wikidataLookup(query,sequence);
+    if(sequence!==lookupSequence)return false;
+    detectedCandidates=candidates;
+    if(!candidates.length){
+      selectedCandidate=null;
+      lookupStatus.textContent='لم أجد نتيجة موثوقة لهذا الاسم في قاعدة البيانات. جرّب الاسم الإنجليزي الأصلي، أو اختر النوع والسنة يدويًا من القائمتين.';
+      updateAddPreview();return false;
+    }
+    const top=candidates[0];
+    const second=candidates[1];
+    const unambiguous=top.exact&&(!second||top.score-second.score>=12||(!second.exact));
+    if(unambiguous){applyDetectedCandidate(top);return true;}
+    selectedCandidate=null;
+    lookupStatus.textContent='وجدت أكثر من نتيجة محتملة. اختر العمل الصحيح من القائمة ليتم تعبئة النوع والسنة تلقائيًا.';
+    renderCandidates(candidates.slice(0,6));
+    return false;
+  }catch(err){
+    if(sequence===lookupSequence)lookupStatus.textContent='تعذّر جلب البيانات تلقائيًا من قاعدة البيانات. تأكد من اتصال الإنترنت، أو اختر النوع والسنة يدويًا.';
+    updateAddPreview();return false;
+  }finally{
+    if(sequence===lookupSequence){lookupBusy=false;lookupBtn.disabled=false;}
+  }
+}
+function scheduleLookup(){
+  clearTimeout(lookupTimer);
+  selectedCandidate=null;detectedCandidates=[];matchList.hidden=true;matchList.innerHTML='';
+  addKindSelect.value='';addYearSelect.value='';
+  const q=addTitleInput.value.trim();
+  if(q.length<3){lookupStatus.textContent='اكتب اسم العمل، وسيتم تحديد النوع والسنة تلقائيًا بعد قليل.';updateAddPreview();return;}
+  lookupStatus.textContent='سيتم التعرف تلقائيًا على النوع والسنة…';
+  lookupTimer=setTimeout(()=>lookupAddTitle(false),700);
+}
+addTitleInput.addEventListener('input',scheduleLookup);
+lookupBtn.addEventListener('click',()=>lookupAddTitle(true));
+addKindSelect.addEventListener('change',()=>{selectedCandidate=selectedCandidate?{...selectedCandidate,kind:addKindSelect.value}:null;updateAddPreview();});
+addYearSelect.addEventListener('change',()=>{selectedCandidate=selectedCandidate?{...selectedCandidate,year:Number(addYearSelect.value)}:null;updateAddPreview();});
+addSlugInput.addEventListener('input',updateAddPreview);
+document.getElementById('addForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  clearTimeout(lookupTimer);
+  // Open a blank tab during the original user click so the browser does not block the later redirect after lookup.
+  const resultTab=window.open('about:blank','_blank');
+  const title=addTitleInput.value.trim();
+  if(!title){if(resultTab)resultTab.close();alert('اكتب اسم العمل أولًا.');return;}
+  let d=currentAddDetails();
+  if(!d.kind||!d.year){
+    const ok=await lookupAddTitle(true);
+    d=currentAddDetails();
+    if(!ok||!d.kind||!d.year){if(resultTab)resultTab.close();alert('لم أتمكن من تحديد العمل بشكل مؤكد. اختر نتيجة صحيحة من القائمة أو حدد النوع والسنة يدويًا.');return;}
+  }
+  const displayTitle=d.title;
+  const canonical=d.canonical;
+  let directUrl;
+  try{directUrl=buildDirectUrl(canonical,d.kind,d.routeYear,d.slug);}catch(err){if(resultTab)resultTab.close();alert(err.message);return;}
+  const norm=v=>normalizeMediaTitle(v).replace(/\s+/g,'');
+  const existing=masterItems.find(x=>norm(x.title)===norm(displayTitle)&&x.kind===d.kind&&Number(x.year||0)===d.year);
+  if(existing){
+    removed.delete(String(existing.id));persistRemoved();
+    customLinks[String(existing.id)]=directUrl;persistLinks();
+    if(existing.isUserAdded){existing.pageLinks=[{label:'فتح صفحة العمل',url:directUrl}];existing.year=d.year;existing.yearLabel=String(d.year);existing.years=[d.year];persistAdded();}
+    activeYear='all';activeKind='الكل';search.value=existing.title;
+    document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='الكل'));
+    render();showToast('العمل موجود بالفعل؛ تم تحديث رابطه وفتحه.');if(resultTab)resultTab.location.href=directUrl;else showToast('تم تحديث الرابط؛ افتح صفحة العمل من زر القائمة.');return;
+  }
+  const id='added-'+Date.now()+'-'+Math.floor(Math.random()*100000);
+  const item={id,title:displayTitle,kind:d.kind,year:d.year,yearLabel:String(d.year),verifiedUrl:'',status:'needs_check',statusText:'رابط مُنشأ بعد التعرف التلقائي — غير مختبر',note:`تم تحديد النوع والسنة تلقائيًا من قاعدة بيانات الأعمال. سنة الرابط المستخدمة: ${d.routeYear}.`,pageLinks:[{label:'فتح صفحة العمل',url:directUrl}],urlVerified:false,years:[d.year],isUserAdded:true};
+  masterItems.push(item);
+  const saved=persistAdded();
+  activeYear='all';activeKind='الكل';search.value=displayTitle;
+  document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='الكل'));
+  render();
+  addTitleInput.value='';addKindSelect.value='';addYearSelect.value='';addSlugInput.value='';selectedCandidate=null;detectedCandidates=[];matchList.hidden=true;matchList.innerHTML='';
+  lookupStatus.textContent='اكتب اسم العمل التالي وسيتم تحديد النوع والسنة تلقائيًا.';updateAddPreview();
+  showToast(saved?'تمت إضافة العمل بالبيانات المحددة تلقائيًا وفتح الرابط.':'تمت إضافة العمل وفتح الرابط؛ لكن تعذّر حفظه محليًا.');
+  if(resultTab)resultTab.location.href=directUrl;else showToast('تمت الإضافة؛ افتح صفحة العمل من زر القائمة لأن المتصفح منع فتح تبويب تلقائي.');
+});
+search.addEventListener('input',render);
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{activeKind=btn.dataset.filter;activeYear='all';document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===btn));render();}));
+yearBar.addEventListener('click',e=>{const btn=e.target.closest('[data-year]');if(!btn)return;activeYear=btn.dataset.year;render();});
+restoreBtn.addEventListener('click',()=>{if(!removed.size)return;if(!confirm('استعادة كل الأعمال التي حذفتها؟'))return;removed.clear();lastRemovedId=null;persistRemoved();render();showToast('تمت استعادة كل الأعمال.');});
+render();
+</script>
+</body>
+</html>
