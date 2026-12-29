@@ -542,7 +542,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   display: grid;
   grid-template-columns: minmax(230px, .78fr) minmax(320px, 1.22fr);
   grid-template-areas:
-    "heading heading"
     "search types"
     "years years"
     "restore restore";
@@ -550,30 +549,26 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   gap: 13px 22px;
   padding: 16px 20px;
 }
-.filter-panel > .panel-heading {
-  grid-area: heading;
-  margin: 0;
-}
 .filter-panel > .search-wrap {
   grid-area: search;
   align-self: center;
   margin: 0;
 }
-.filter-panel > .control-group:nth-of-type(3) {
+.filter-panel > .control-group:nth-of-type(2) {
   grid-area: types;
   min-width: 0;
   margin: 0;
   padding: 0;
   border: 0;
 }
-.filter-panel > .control-group:nth-of-type(4) {
+.filter-panel > .control-group:nth-of-type(3) {
   grid-area: years;
   min-width: 0;
   margin: 0;
   padding: 12px 0 0;
   border-top: 1px solid var(--line);
 }
-.filter-panel > .control-group:nth-of-type(5) {
+.filter-panel > .control-group:nth-of-type(4) {
   grid-area: restore;
   margin: 0;
   padding: 0;
@@ -637,7 +632,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .filter-panel {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "heading"
       "search"
       "types"
       "years"
@@ -645,7 +639,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     gap: 12px;
     padding: 14px;
   }
-  .filter-panel > .control-group:nth-of-type(4) {
+  .filter-panel > .control-group:nth-of-type(3) {
     padding-top: 11px;
   }
   .yearbar {
@@ -662,6 +656,51 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .item { min-height: 0; }
 }
 
+
+/* Clean, content-first interface */
+.app-shell { padding: 14px 0 24px; }
+.topbar { margin-bottom: 10px; }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; }
+.brand-copy strong { font-size: 15px; }
+.stats { gap: 8px; margin: 10px 0 12px; }
+.stat { min-height: 64px; padding: 10px 14px; gap: 0; }
+.stat-copy { gap: 2px; }
+.stat b { font-size: 22px; }
+.stat span { font-size: 10px; }
+.add-panel { margin-bottom: 11px; padding: 15px 17px; }
+.add-head { margin-bottom: 10px; }
+.add-heading-icon { width: 34px; height: 34px; font-size: 19px; }
+.add-head h2 { font-size: 14px; }
+.add-feedback { display: none; }
+.add-feedback:has(> .add-hint:not(:empty)) { display: grid; }
+.add-feedback > .add-hint:empty { display: none; }
+.filter-panel { padding: 13px 16px; gap: 10px 18px; }
+.filter-panel .control-label { margin-bottom: 6px; }
+.filter-panel .control-label strong { font-size: 10px; }
+.filter-panel .filters { gap: 6px; }
+.filter, .action { min-height: 30px; padding: 5px 9px; }
+.yearbar { gap: 6px; }
+.yearbtn { min-height: 29px; padding: 4px 8px; }
+.results-panel { margin-top: 10px; padding: 13px; }
+.grid { gap: 9px; }
+.item { min-height: 0; padding: 11px 12px; }
+.name { font-size: 13px; }
+.meta { gap: 5px; margin-top: 5px; }
+.tag { min-height: 19px; padding: 1px 7px; font-size: 9px; }
+.status { font-size: 9px; }
+.links { gap: 6px; padding-top: 9px; }
+.open, .editlink, .delete { min-height: 28px; padding: 5px 8px; font-size: 9px; }
+.note { margin-top: 5px; font-size: 9px; }
+@media (max-width: 720px) {
+  .app-shell { padding-top: 10px; }
+  .stats { gap: 7px; margin: 8px 0 10px; }
+  .stat { min-height: 56px; padding: 8px 10px; }
+  .stat b { font-size: 20px; }
+  .add-panel { padding: 13px; }
+  .filter-panel { padding: 12px; }
+  .results-panel { margin-top: 9px; padding: 10px; }
+}
+
 </style>
 </head>
 <body>
@@ -669,50 +708,24 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   <header class="topbar">
     <a class="brand" href="https://1moreseed.org/" target="_blank" rel="noopener noreferrer" aria-label="1MoreSeed">
       <span class="brand-mark">1M</span>
-      <span class="brand-copy"><strong>مكتبتي للمشاهدة</strong><small>PERSONAL WATCHLIST</small></span>
+      <span class="brand-copy"><strong>قائمة المشاهدة</strong></span>
     </a>
     <div class="topbar-right">
-      <span class="local-pill">قائمة شخصية</span>
       <a class="site-link" href="https://1moreseed.org/" target="_blank" rel="noopener noreferrer">زيارة 1MoreSeed <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <section class="hero" aria-labelledby="pageTitle">
-    <div class="hero-copy">
-      <div class="kicker">YOUR PERSONAL MEDIA LIBRARY</div>
-      <h1 id="pageTitle">كل أعمالك المفضلة، <span>في مكان واحد.</span></h1>
-      <p>مكتبة مرتبة لأفلامك ومسلسلاتك وأنميك. ابحث بسرعة، استعرض حسب النوع والسنة، وافتح صفحة العمل مباشرة على 1MoreSeed.</p>
-      <div class="hero-bottom">
-        <span class="hero-caption"><strong>بحث سريع</strong> · تصنيفات مرنة · روابط مباشرة</span>
-        <span class="hero-divider" aria-hidden="true"></span>
-        <span class="hero-caption">واجهة عربية بالكامل</span>
-      </div>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="poster-orbit"></div>
-      <div class="poster-stack">
-        <div class="poster poster-one"><span class="poster-mark">01</span><span class="poster-label">CINEMA</span></div>
-        <div class="poster poster-two"><span class="poster-mark">02</span><span class="poster-label">SERIES</span></div>
-        <div class="poster poster-three"><span class="poster-mark">03</span><span class="poster-label">ANIME</span></div>
-      </div>
-    </div>
-  </section>
-
   <section class="stats" aria-label="إحصائيات القائمة">
     <div class="stat">
-      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M17 9h4M3 15h4M17 15h4"/></svg></span>
-      <span class="stat-copy"><b id="total">0</b><span>إجمالي الأعمال المتبقية</span></span>
+      <span class="stat-copy"><b id="total">0</b><span>إجمالي الأعمال</span></span>
     </div>
     <div class="stat">
-      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span>
       <span class="stat-copy"><b id="movies">0</b><span>أفلام</span></span>
     </div>
     <div class="stat">
-      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M16 4v16M3 9h5M16 9h5M3 15h5M16 15h5"/></svg></span>
       <span class="stat-copy"><b id="series">0</b><span>مسلسلات</span></span>
     </div>
     <div class="stat">
-      <span class="stat-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M16 9h4M4 15h4M16 15h4"/><path d="m10 10 4 2-4 2z"/></svg></span>
       <span class="stat-copy"><b id="anime">0</b><span>أنمي</span></span>
     </div>
   </section>
@@ -721,7 +734,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     <div class="add-head">
       <div class="add-title-wrap">
         <span class="add-heading-icon" aria-hidden="true">＋</span>
-        <div><h2>أضف عملًا جديدًا</h2><small>اكتب الاسم وسيحاول النظام تحديد النوع وسنة الإصدار تلقائيًا.</small></div>
+        <div><h2>إضافة عمل</h2></div>
       </div>
     </div>
     <form class="add-form" id="addForm">
@@ -863,26 +876,24 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     
       </select>
       <button class="add-lookup" id="lookupBtn" type="button">تحديد النوع والسنة</button>
-      <input class="add-input" id="addSlug" type="text" maxlength="140" placeholder="تصحيح اسم الرابط (اختياري)" aria-label="اسم الرابط المخصص" autocomplete="off">
-      <button class="add-submit" id="addSubmit" type="submit">إضافة وفتح الصفحة <span aria-hidden="true">↗</span></button>
+      <input class="add-input" id="addSlug" type="text" maxlength="140" placeholder="اسم الرابط المخصص (اختياري)" aria-label="اسم الرابط المخصص" autocomplete="off">
+      <button class="add-submit" id="addSubmit" type="submit">إضافة وفتح <span aria-hidden="true">↗</span></button>
     </form>
     <div class="add-feedback">
-      <div class="add-hint" id="lookupStatus" aria-live="polite">اكتب اسم العمل، وسيبحث النظام تلقائيًا عن بياناته. السنة والنوع يظهران هنا دون الحاجة لإدخالهما يدويًا.</div>
-      <div class="add-hint" id="addPreview" dir="ltr">الرابط المباشر سيظهر بعد التعرف على العمل.</div>
+      <div class="add-hint" id="lookupStatus" aria-live="polite"></div>
+      <div class="add-hint" id="addPreview" dir="ltr"></div>
     </div>
     <div class="match-list" id="matchList" hidden></div>
-    <div class="add-footnote">التعرف على الاسم والنوع والسنة يتم تلقائيًا من قواعد بيانات الأفلام والمسلسلات والأنمي (Wikidata وAniList). قد تختلف سنة الرابط في 1MoreSeed عن سنة الإصدار في بعض الصفحات. الأنمي يستخدم مسار <code>/series/</code>.</div>
   </section>
 
   <section class="library-layout" aria-label="مكتبة الأعمال">
     <aside class="filter-panel">
-      <div class="panel-heading"><h2>تصفّح المكتبة</h2><small>فلترة النتائج</small></div>
       <div class="search-wrap">
         <span class="search-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span>
-        <input class="search" id="search" type="search" placeholder="ابحث بالاسم أو السنة..." autocomplete="off" aria-label="البحث في القائمة">
+        <input class="search" id="search" type="search" placeholder="ابحث بالاسم..." autocomplete="off" aria-label="البحث في القائمة">
       </div>
       <div class="control-group">
-        <div class="control-label"><strong>نوع العمل</strong><span>اختر تصنيفًا</span></div>
+        <div class="control-label"><strong>النوع</strong></div>
         <div class="filters" role="group" aria-label="تصفية حسب النوع">
           <button class="filter active" data-filter="الكل" type="button">الكل</button>
           <button class="filter" data-filter="فيلم" type="button">أفلام</button>
@@ -892,7 +903,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
         </div>
       </div>
       <div class="control-group">
-        <div class="control-label"><strong>سنة الإصدار</strong><span>تتغير حسب النوع</span></div>
+        <div class="control-label"><strong>السنة</strong></div>
         <div class="yearbar" id="years"></div>
       </div>
       <div class="control-group">
@@ -901,16 +912,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     </aside>
 
     <section class="results-panel" aria-label="نتائج القائمة">
-      <div class="results-heading">
-        <div class="results-title"><span class="results-eyebrow">YOUR COLLECTION</span><h2>أعمالك</h2><span class="results-subtitle">افتح صفحة العمل أو عدّل رابطه من هنا.</span></div>
-        <span class="results-context">قائمة 1MoreSeed</span>
-      </div>
       <section class="grid" id="list"></section>
-      <div class="empty" id="empty">لا توجد نتائج مطابقة.</div>
+      <div class="empty" id="empty">لا توجد نتائج.</div>
     </section>
   </section>
 
-  <footer class="foot">قائمة شخصية للأفلام والمسلسلات والأنمي · تعمل كصفحة ثابتة دون خادم أو خطوات بناء.</footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
@@ -952,7 +958,7 @@ function currentItems(){return masterItems.filter(x=>!removed.has(String(x.id)))
 function urlFor(x){const pages=x.pageLinks||[];return customLinks[String(x.id)] || x.verifiedUrl || (pages[0]&&pages[0].url) || '';}
 function updateStats(){const a=currentItems();document.getElementById('total').textContent=a.length;document.getElementById('movies').textContent=a.filter(x=>x.kind==='فيلم').length;document.getElementById('series').textContent=a.filter(x=>x.kind==='مسلسل').length;document.getElementById('anime').textContent=a.filter(x=>x.kind==='انمي').length;removedCountEl.textContent=removed.size;restoreBtn.hidden=removed.size===0;}
 function itemsForActiveKind(){
-  return currentItems().filter(x => activeKind==='الكل' || (activeKind==='غير محدد' ? (x.status==='needs_check' && x.kind==='غير محدد') : x.kind===activeKind));
+  return currentItems().filter(x => activeKind==='الكل' || (activeKind==='غير محدد' ? x.status==='needs_check' : x.kind===activeKind));
 }
 function renderYearButtons(){
   // Year counts are scoped to the currently selected category, not the whole library.
@@ -967,13 +973,58 @@ function renderYearButtons(){
   // If the previous category's year is not present in this category, clear it.
   if(activeYear!=='all' && activeYear!=='unknown' && !counts.has(String(activeYear))) activeYear='all';
   if(activeYear==='unknown' && !unknown) activeYear='all';
-  const buttons=[`<button class="yearbtn ${activeYear==='all'?'active':''}" data-year="all">كل السنوات <span>${scoped.length}</span></button>`];
+  const buttons=[`<button class="yearbtn ${activeYear==='all'?'active':''}" data-year="all">الكل <span>${scoped.length}</span></button>`];
   for(const y of years) buttons.push(`<button class="yearbtn ${activeYear===y?'active':''}" data-year="${y}">${y} <span>${counts.get(y)}</span></button>`);
   if(unknown) buttons.push(`<button class="yearbtn ${activeYear==='unknown'?'active':''}" data-year="unknown">بدون سنة <span>${unknown}</span></button>`);
   yearBar.innerHTML=buttons.join('');
 }
 
-function render(){updateStats();renderYearButtons();const q=search.value.trim().toLocaleLowerCase();const shown=itemsForActiveKind().filter(x=>{const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);const yearOK=activeYear==='all'||(activeYear==='unknown'?!ys.length:ys.map(String).includes(activeYear));const hay=(x.title+' '+x.kind+' '+ys.join(' ')+' '+(x.year||'')+' '+(x.note||'')).toLocaleLowerCase();return yearOK&&(!q||hay.includes(q));});list.innerHTML=shown.map(x=>{const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);const link=urlFor(x);const hasDirect=!!link;const isCustom=!!customLinks[String(x.id)];const pages=isCustom?[{label:'فتح الصفحة المحفوظة',url:link}]:(x.pageLinks||[]);const statusClass=hasDirect?'status':'status warning';const typeLabel=x.kind==='غير محدد'?'يحتاج تحديد':x.kind;const direct=pages.map((p,i)=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(pages.length>1?p.label:'فتح صفحة العمل')} ↗</a>`).join('');const siteSearch='';const edit=`<button class="editlink" type="button" data-edit="${x.id}">${(isCustom||x.isUserAdded)?'تعديل الرابط':'حفظ رابط مباشر'}</button>`;const years=ys.length?ys.join(' / '):'السنة غير محددة';const linkStatus=isCustom?'رابط مباشر محفوظ يدويًا':x.urlVerified?'رابط مباشر أرسلته أنت':(x.isUserAdded&&hasDirect)?'رابط مباشر مُنشأ من بياناتك — غير مختبر':hasDirect?'رابط مباشر من القائمة السابقة — غير مختبر':'لا يوجد رابط مباشر — أضفه يدويًا';return `<article class="item" data-id="${x.id}"><div class="main"><span class="name">${esc(x.title)}</span><div class="meta"><span class="tag">${esc(typeLabel)}</span><span class="tag">${esc(years)}</span><span class="${statusClass}">${linkStatus}</span></div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}<div class="links">${direct}${edit}</div></div><div class="actions"><button class="delete" type="button" data-remove="${x.id}" aria-label="حذف ${esc(x.title)}">🗑 حذف</button></div></article>`;}).join('');document.getElementById('empty').style.display=shown.length?'none':'block';}
+function render(){
+  updateStats();
+  renderYearButtons();
+  const q=search.value.trim().toLocaleLowerCase();
+  const shown=itemsForActiveKind().filter(x=>{
+    const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);
+    const yearOK=activeYear==='all'||(activeYear==='unknown'?!ys.length:ys.map(String).includes(activeYear));
+    const hay=(x.title+' '+x.kind+' '+ys.join(' ')+' '+(x.year||'')).toLocaleLowerCase();
+    return yearOK&&(!q||hay.includes(q));
+  });
+  const helpfulNotes={
+    'برشامة':'لا يوجد رابط محفوظ؛ أضفه يدويًا.',
+    'Harold':'الاسم غير مكتمل؛ حدّد العمل أولًا.',
+    'Sisu':'تأكد من اختيار الجزء الصحيح.',
+    'Scary Movie':'حدد الجزء المطلوب من السلسلة.',
+    'Berlin':'Berlin and the Jewels of Paris'
+  };
+  list.innerHTML=shown.map(x=>{
+    const ys=(x.years&&x.years.length)?x.years:(x.year?[x.year]:[]);
+    const link=urlFor(x);
+    const hasDirect=!!link;
+    const isCustom=!!customLinks[String(x.id)];
+    const pages=isCustom?[{label:'فتح الصفحة المحفوظة',url:link}]:(x.pageLinks||[]);
+    const statusClass=hasDirect?'status':'status warning';
+    const typeLabel=x.kind==='غير محدد'?'غير محدد':x.kind;
+    const direct=pages.map(p=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">فتح الصفحة ↗</a>`).join('');
+    const edit=`<button class="editlink" type="button" data-edit="${x.id}">تعديل الرابط</button>`;
+    const years=ys.length?ys.join(' / '):'بلا سنة';
+    const linkStatus=isCustom?'مخصص':x.urlVerified?'مؤكد':hasDirect?'غير مؤكد':'بلا رابط';
+    const note=helpfulNotes[x.title]||'';
+    return `<article class="item" data-id="${x.id}">
+      <div class="main">
+        <span class="name">${esc(x.title)}</span>
+        <div class="meta">
+          <span class="tag">${esc(typeLabel)}</span>
+          <span class="tag">${esc(years)}</span>
+          <span class="${statusClass}">${linkStatus}</span>
+        </div>
+        ${note?`<div class="note">${esc(note)}</div>`:''}
+        <div class="links">${direct}${edit}</div>
+      </div>
+      <div class="actions"><button class="delete" type="button" data-remove="${x.id}" aria-label="حذف ${esc(x.title)}">حذف</button></div>
+    </article>`;
+  }).join('');
+  document.getElementById('empty').style.display=shown.length?'none':'block';
+}
 function showToast(message,undo=false){toast.innerHTML=esc(message)+(undo?' <button type="button" id="undo">تراجع</button>':'');toast.style.display='block';if(toastTimer)clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.style.display='none',6000);const undoBtn=document.getElementById('undo');if(undoBtn)undoBtn.addEventListener('click',()=>{if(lastRemovedId!==null){removed.delete(String(lastRemovedId));persistRemoved();lastRemovedId=null;render();toast.style.display='none';}});}
 list.addEventListener('click',e=>{const del=e.target.closest('[data-remove]');if(del){const id=String(del.dataset.remove);const item=masterItems.find(x=>String(x.id)===id);if(!item||!confirm(`حذف «${item.title}» من قائمتك؟`))return;removed.add(id);lastRemovedId=id;const ok=persistRemoved();render();showToast(ok?'تم حذف العمل وحفظ التغيير.':'تم الحذف في العرض الحالي فقط؛ التخزين غير متاح.',true);return;}const edit=e.target.closest('[data-edit]');if(edit){const id=String(edit.dataset.edit);const item=masterItems.find(x=>String(x.id)===id);if(!item)return;const current=urlFor(item);const pasted=prompt(`الصق رابط صفحة «${item.title}» الكامل من 1MoreSeed.\nمثال: https://1moreseed.org/movies/hard-candy-2006`,current||'https://1moreseed.org/');if(pasted===null)return;const value=pasted.trim();if(!value){delete customLinks[id];persistLinks();render();showToast('تم حذف الرابط المخصص والعودة إلى الرابط الأصلي الموجود في القائمة.');return;}try{const u=new URL(value);if(u.protocol!=='https:'||u.hostname!=='1moreseed.org'||u.pathname==='/'||u.pathname==='/home'){alert('الرابط يجب أن يكون صفحة عمل داخل 1moreseed.org، وليس الصفحة الرئيسية.');return;}customLinks[id]=u.href;const ok=persistLinks();render();showToast(ok?'تم حفظ الرابط المباشر لهذا العمل.':'حُفظ الرابط في الجلسة الحالية فقط؛ التخزين المحلي غير متاح.');}catch(err){alert('الرابط غير صالح. الصق الرابط الكامل الذي يبدأ بـ https://1moreseed.org/');}return;}});
 function arabicToLatinSlug(value){
@@ -1118,14 +1169,14 @@ function currentAddDetails(){
 function updateAddPreview(){
   const d=currentAddDetails();
   const preview=document.getElementById('addPreview');
-  if(!d.title||!d.kind||!d.year){preview.textContent='الرابط المباشر سيظهر بعد تحديد النوع والسنة تلقائيًا.';return;}
+  if(!d.title||!d.kind||!d.year){preview.textContent='';return;}
   try{preview.textContent=buildDirectUrl(d.canonical,d.kind,d.routeYear,d.slug);}catch(err){preview.textContent=err.message;}
 }
 function applyDetectedCandidate(candidate){
   selectedCandidate=candidate;
   addKindSelect.value=candidate.kind;
   addYearSelect.value=String(candidate.year);
-  lookupStatus.textContent=`تم التعرف تلقائيًا: ${candidate.title} — ${candidate.kind} — ${candidate.year} (${candidate.provider||'قاعدة البيانات'}). يمكنك الإضافة الآن أو تعديل النوع/السنة عند الضرورة.`;
+  lookupStatus.textContent=`${candidate.title} · ${candidate.kind} · ${candidate.year}`;
   matchList.hidden=true;matchList.innerHTML='';
   updateAddPreview();
 }
@@ -1136,16 +1187,16 @@ function renderCandidates(candidates){
 }
 async function lookupAddTitle(manual=false){
   const query=addTitleInput.value.trim();
-  if(query.length<2){lookupStatus.textContent='اكتب اسم العمل أولًا.';return false;}
+  if(query.length<2){lookupStatus.textContent='اكتب اسم العمل.';return false;}
   const sequence=++lookupSequence;
-  lookupBusy=true;lookupBtn.disabled=true;lookupStatus.textContent='جارٍ تحديد نوع العمل وسنة الإصدار تلقائيًا…';
+  lookupBusy=true;lookupBtn.disabled=true;lookupStatus.textContent='جارٍ البحث…';
   try{
     const candidates=await wikidataLookup(query,sequence);
     if(sequence!==lookupSequence)return false;
     detectedCandidates=candidates;
     if(!candidates.length){
       selectedCandidate=null;
-      lookupStatus.textContent='لم أجد نتيجة موثوقة لهذا الاسم في قاعدة البيانات. جرّب الاسم الإنجليزي الأصلي، أو اختر النوع والسنة يدويًا من القائمتين.';
+      lookupStatus.textContent='لا توجد نتيجة واضحة؛ أدخل النوع والسنة يدويًا.';
       updateAddPreview();return false;
     }
     const top=candidates[0];
@@ -1153,11 +1204,11 @@ async function lookupAddTitle(manual=false){
     const unambiguous=top.exact&&(!second||top.score-second.score>=12||(!second.exact));
     if(unambiguous){applyDetectedCandidate(top);return true;}
     selectedCandidate=null;
-    lookupStatus.textContent='وجدت أكثر من نتيجة محتملة. اختر العمل الصحيح من القائمة ليتم تعبئة النوع والسنة تلقائيًا.';
+    lookupStatus.textContent='اختر العمل الصحيح من النتائج.';
     renderCandidates(candidates.slice(0,6));
     return false;
   }catch(err){
-    if(sequence===lookupSequence)lookupStatus.textContent='تعذّر جلب البيانات تلقائيًا من قاعدة البيانات. تأكد من اتصال الإنترنت، أو اختر النوع والسنة يدويًا.';
+    if(sequence===lookupSequence)lookupStatus.textContent='تعذّر البحث؛ أدخل النوع والسنة يدويًا.';
     updateAddPreview();return false;
   }finally{
     if(sequence===lookupSequence){lookupBusy=false;lookupBtn.disabled=false;}
@@ -1168,8 +1219,8 @@ function scheduleLookup(){
   selectedCandidate=null;detectedCandidates=[];matchList.hidden=true;matchList.innerHTML='';
   addKindSelect.value='';addYearSelect.value='';
   const q=addTitleInput.value.trim();
-  if(q.length<3){lookupStatus.textContent='اكتب اسم العمل، وسيتم تحديد النوع والسنة تلقائيًا بعد قليل.';updateAddPreview();return;}
-  lookupStatus.textContent='سيتم التعرف تلقائيًا على النوع والسنة…';
+  if(q.length<3){lookupStatus.textContent='';updateAddPreview();return;}
+  lookupStatus.textContent='جارٍ البحث…';
   lookupTimer=setTimeout(()=>lookupAddTitle(false),700);
 }
 addTitleInput.addEventListener('input',scheduleLookup);
@@ -1212,7 +1263,7 @@ document.getElementById('addForm').addEventListener('submit',async e=>{
   document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter==='الكل'));
   render();
   addTitleInput.value='';addKindSelect.value='';addYearSelect.value='';addSlugInput.value='';selectedCandidate=null;detectedCandidates=[];matchList.hidden=true;matchList.innerHTML='';
-  lookupStatus.textContent='اكتب اسم العمل التالي وسيتم تحديد النوع والسنة تلقائيًا.';updateAddPreview();
+  lookupStatus.textContent='';updateAddPreview();
   showToast(saved?'تمت إضافة العمل بالبيانات المحددة تلقائيًا وفتح الرابط.':'تمت إضافة العمل وفتح الرابط؛ لكن تعذّر حفظه محليًا.');
   if(resultTab)resultTab.location.href=directUrl;else showToast('تمت الإضافة؛ افتح صفحة العمل من زر القائمة لأن المتصفح منع فتح تبويب تلقائي.');
 });
