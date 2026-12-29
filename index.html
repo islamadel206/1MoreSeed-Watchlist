@@ -1002,7 +1002,7 @@ function render(){
     const hasDirect=!!link;
     const isCustom=!!customLinks[String(x.id)];
     const pages=isCustom?[{label:'فتح الصفحة المحفوظة',url:link}]:(x.pageLinks||[]);
-    const statusClass=hasDirect?'status':'status warning';
+    const statusClass=(isCustom||x.urlVerified)?'status':'status warning';
     const typeLabel=x.kind==='غير محدد'?'غير محدد':x.kind;
     const direct=pages.map(p=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">فتح الصفحة ↗</a>`).join('');
     const edit=`<button class="editlink" type="button" data-edit="${x.id}">تعديل الرابط</button>`;
