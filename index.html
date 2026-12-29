@@ -701,6 +701,142 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .results-panel { margin-top: 9px; padding: 10px; }
 }
 
+
+/* Readable cards: title first, release year clearly separated */
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  align-items: stretch;
+  gap: 12px;
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 11px;
+  min-height: 0;
+  padding: 16px 17px 14px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #1b242d, #141b23);
+}
+.item:hover { transform: translateY(-2px); }
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+.name {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+  padding: 0;
+  color: #f7f5ef;
+  font-size: clamp(16px, 1.15vw, 19px);
+  font-weight: 850;
+  line-height: 1.38;
+  letter-spacing: -.2px;
+  overflow-wrap: anywhere;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  min-height: 35px;
+}
+.year-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  min-height: 34px;
+  padding: 4px 11px;
+  border: 1px solid rgba(215,183,121,.34);
+  border-radius: 9px;
+  color: var(--gold-light);
+  background: linear-gradient(135deg, rgba(215,183,121,.16), rgba(215,183,121,.07));
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.year-badge small {
+  color: #c6b58f;
+  font-size: 9px;
+  font-weight: 700;
+}
+.year-badge b {
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 850;
+  letter-spacing: .3px;
+}
+.type-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 4px 10px;
+  border: 1px solid rgba(164,185,194,.16);
+  border-radius: 8px;
+  color: #d3dce0;
+  background: rgba(151,174,184,.08);
+  font-size: 11px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.status::before { width: 6px; height: 6px; }
+.status.warning { color: #efc77f; }
+.note {
+  margin: -1px 0 0;
+  color: #aeb8bf;
+  font-size: 11px;
+  line-height: 1.55;
+}
+.links {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 3px;
+}
+.open, .editlink {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 12px;
+  border-radius: 9px;
+  font-size: 11px;
+}
+.open { font-weight: 850; }
+.delete {
+  flex: 0 0 auto;
+  min-height: 27px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 10px;
+  opacity: .76;
+}
+.delete:hover { opacity: 1; }
+@media (max-width: 980px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .name { font-size: 17px; }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  .item { padding: 14px; gap: 10px; }
+  .name { font-size: 18px; }
+  .year-badge { min-height: 33px; }
+  .links { gap: 7px; }
+}
+
 </style>
 </head>
 <body>
@@ -1002,25 +1138,26 @@ function render(){
     const hasDirect=!!link;
     const isCustom=!!customLinks[String(x.id)];
     const pages=isCustom?[{label:'فتح الصفحة المحفوظة',url:link}]:(x.pageLinks||[]);
-    const statusClass=(isCustom||x.urlVerified)?'status':'status warning';
-    const typeLabel=x.kind==='غير محدد'?'غير محدد':x.kind;
-    const direct=pages.map(p=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">فتح الصفحة ↗</a>`).join('');
+    const confirmed=isCustom||x.urlVerified;
+    const statusClass=confirmed?'status':'status warning';
+    const typeLabel=x.kind==='انمي'?'أنمي':x.kind==='غير محدد'?'غير محدد':x.kind;
+    const yearLabel=ys.length?ys.join(' / '):'—';
+    const direct=pages.map(p=>`<a class="open" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">فتح الصفحة <span aria-hidden="true">↗</span></a>`).join('');
     const edit=`<button class="editlink" type="button" data-edit="${x.id}">تعديل الرابط</button>`;
-    const years=ys.length?ys.join(' / '):'بلا سنة';
-    const linkStatus=isCustom?'مخصص':x.urlVerified?'مؤكد':hasDirect?'غير مؤكد':'بلا رابط';
+    const linkStatus=isCustom?'رابط مخصص':x.urlVerified?'رابط مؤكد':hasDirect?'غير مؤكد':'لا يوجد رابط';
     const note=helpfulNotes[x.title]||'';
     return `<article class="item" data-id="${x.id}">
-      <div class="main">
+      <div class="card-head">
         <span class="name">${esc(x.title)}</span>
-        <div class="meta">
-          <span class="tag">${esc(typeLabel)}</span>
-          <span class="tag">${esc(years)}</span>
-          <span class="${statusClass}">${linkStatus}</span>
-        </div>
-        ${note?`<div class="note">${esc(note)}</div>`:''}
-        <div class="links">${direct}${edit}</div>
+        <button class="delete" type="button" data-remove="${x.id}" aria-label="حذف ${esc(x.title)}">حذف</button>
       </div>
-      <div class="actions"><button class="delete" type="button" data-remove="${x.id}" aria-label="حذف ${esc(x.title)}">حذف</button></div>
+      <div class="meta">
+        <span class="year-badge"><small>السنة</small><b>${esc(yearLabel)}</b></span>
+        <span class="type-badge">${esc(typeLabel)}</span>
+        <span class="${statusClass}">${linkStatus}</span>
+      </div>
+      ${note?`<div class="note">${esc(note)}</div>`:''}
+      <div class="links">${direct}${edit}</div>
     </article>`;
   }).join('');
   document.getElementById('empty').style.display=shown.length?'none':'block';
